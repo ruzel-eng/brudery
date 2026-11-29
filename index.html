@@ -1,0 +1,2771 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Брудеры для птицы собственного производства</title>
+
+    <!-- Шрифт Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                    },
+                    colors: {
+                        cream: {
+                            50: '#FAF8F5',
+                            100: '#F3EFE8',
+                            200: '#E6DFD3',
+                        },
+                        wood: {
+                            100: '#F5EDE3',
+                            400: '#C49A6C',
+                            600: '#9A7248',
+                        },
+                        forest: {
+                            50: '#EEF5F0',
+                            100: '#D6E8DC',
+                            600: '#356B48',
+                            700: '#2D5A3D',
+                            800: '#234730',
+                            900: '#193523',
+                        },
+                        charcoal: {
+                            700: '#3E4641',
+                            800: '#262B28',
+                            900: '#181C1A',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-cream-50 text-charcoal-900 font-sans antialiased selection:bg-forest-100 selection:text-forest-900 overflow-x-hidden">
+
+    <!-- ==========================================
+         1. ШАПКА САЙТА
+         ========================================== -->
+    <header class="sticky top-0 z-30 bg-cream-50/95 backdrop-blur-md border-b border-cream-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
+            <a href="#top" data-scroll-to="top" class="flex items-center gap-2.5 group focus:outline-none touch-manipulation">
+                <span class="w-9 h-9 rounded-xl bg-forest-700 text-cream-50 flex items-center justify-center shadow-sm group-hover:bg-forest-800 transition-colors shrink-0">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="12" rx="2.5"></rect>
+                        <line x1="3" y1="13" x2="21" y2="13"></line>
+                        <line x1="7" y1="17" x2="6" y2="21"></line>
+                        <line x1="17" y1="17" x2="18" y2="21"></line>
+                        <circle cx="17" cy="9" r="1.2" fill="currentColor" stroke="none"></circle>
+                    </svg>
+                </span>
+                <span class="font-semibold text-sm sm:text-base text-charcoal-900 tracking-tight leading-tight">
+                    Брудеры для птицы
+                </span>
+            </a>
+
+            <!-- Навигация для планшетов и ПК -->
+            <nav class="hidden md:flex items-center gap-4 lg:gap-5 text-sm font-medium text-charcoal-700" aria-label="Навигация по разделам">
+                <a href="#models" data-scroll-to="models" class="hover:text-forest-700 transition-colors py-1.5">Модели</a>
+                <a href="#tiers" data-scroll-to="tiers" class="hover:text-forest-700 transition-colors py-1.5">Ярусы</a>
+                <a href="#calculator" data-scroll-to="calculator" class="hover:text-forest-700 transition-colors py-1.5">Калькулятор</a>
+                <a href="#temperature" data-scroll-to="temperature" class="hover:text-forest-700 transition-colors py-1.5">Температура</a>
+                <a href="#prep24h" data-scroll-to="prep24h" class="hover:text-forest-700 transition-colors py-1.5">Запуск</a>
+                <a href="#faq" data-scroll-to="faq" class="hover:text-forest-700 transition-colors py-1.5">Вопросы</a>
+                <button type="button" data-scroll-to="contact" class="px-4 py-2.5 rounded-xl bg-forest-700 text-cream-50 hover:bg-forest-800 active:scale-[0.98] transition-all cursor-pointer touch-manipulation">
+                    Задать вопрос
+                </button>
+            </nav>
+
+            <!-- Кнопка перехода к форме на мобильных -->
+            <button type="button" data-scroll-to="contact" class="md:hidden px-4 py-2.5 rounded-xl bg-forest-700 text-cream-50 text-xs sm:text-sm font-semibold hover:bg-forest-800 active:scale-[0.98] transition-all shrink-0 cursor-pointer touch-manipulation">
+                Задать вопрос
+            </button>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- ==========================================
+             2. ПЕРВЫЙ ЭКРАН (HERO)
+             ========================================== -->
+        <section class="relative pt-7 pb-10 sm:pt-12 sm:pb-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm p-6 sm:p-10 lg:p-12 overflow-hidden relative">
+                    <!-- Декоративные фоновые пятна -->
+                    <div class="pointer-events-none select-none absolute -top-24 -right-24 w-72 h-72 rounded-full bg-forest-50 opacity-80 blur-3xl"></div>
+                    <div class="pointer-events-none select-none absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-wood-100 opacity-70 blur-3xl"></div>
+
+                    <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                        <!-- Текстовый блок -->
+                        <div class="lg:col-span-7 space-y-5">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-50 border border-forest-100 text-forest-800 text-xs sm:text-sm font-medium">
+                                <span class="w-2 h-2 rounded-full bg-forest-700"></span>
+                                Собственное производство • Готовы к работе
+                            </div>
+
+                            <h1 class="text-3xl sm:text-4xl lg:text-[2.6rem] font-bold text-charcoal-900 leading-tight tracking-tight">
+                                Брудеры для птицы собственного производства
+                            </h1>
+
+                            <p class="text-base sm:text-lg text-charcoal-700 leading-relaxed">
+                                <span class="font-semibold text-forest-800">Подходят для гусят, утят, цыплят и других птиц.</span>
+                                Надёжный тёплый корпус, стабильный микроклимат без сквозняков и быстрая уборка с первых суток выращивания.
+                            </p>
+
+                            <!-- Виды птицы -->
+                            <div class="flex flex-wrap gap-2">
+                                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-2xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-medium text-charcoal-900">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-forest-600"></span> Гусята
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-2xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-medium text-charcoal-900">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-forest-600"></span> Утята
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-2xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-medium text-charcoal-900">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-forest-600"></span> Цыплята
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-2xl bg-cream-50 border border-cream-200 text-xs sm:text-sm font-medium text-charcoal-900">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-forest-600"></span> Другие птицы
+                                </span>
+                            </div>
+
+                            <!-- Кнопки плавной прокрутки -->
+                            <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                                <button type="button" data-scroll-to="contact" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-forest-700 hover:bg-forest-800 active:scale-[0.99] text-cream-50 font-semibold text-sm sm:text-base shadow-sm transition-all cursor-pointer touch-manipulation">
+                                    <span>Задать вопрос</span>
+                                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        <polyline points="12 5 19 12 12 19"></polyline>
+                                    </svg>
+                                </button>
+                                <button type="button" data-scroll-to="calculator" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl bg-cream-100 hover:bg-cream-200/80 active:scale-[0.99] text-charcoal-900 font-semibold text-sm sm:text-base border border-cream-200 transition-all cursor-pointer touch-manipulation">
+                                    <span>Рассчитать вместимость</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Схема конструкции брудера в SVG -->
+                        <div class="lg:col-span-5">
+                            <div class="bg-cream-50 rounded-2xl border border-cream-200 p-5 sm:p-6">
+                                <svg viewBox="0 0 360 270" class="w-full h-auto" role="img" aria-label="Схема конструкции брудера">
+                                    <defs>
+                                        <linearGradient id="heroWarmGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#D6E8DC" stop-opacity="0.85" />
+                                            <stop offset="100%" stop-color="#FEF3C7" stop-opacity="0.85" />
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Ножки -->
+                                    <path d="M62 204 L52 254 L64 254 L74 204 Z" fill="#C49A6C" />
+                                    <path d="M298 204 L308 254 L296 254 L286 204 Z" fill="#C49A6C" />
+                                    <path d="M105 204 L98 242 L108 242 L115 204 Z" fill="#B0875B" opacity="0.75" />
+                                    <path d="M255 204 L262 242 L252 242 L245 204 Z" fill="#B0875B" opacity="0.75" />
+                                    <!-- Корпус -->
+                                    <rect x="34" y="28" width="292" height="178" rx="10" fill="#FFFFFF" stroke="#D7D0C3" stroke-width="2.5" />
+                                    <rect x="36" y="30" width="288" height="28" rx="8" fill="#FAF8F5" />
+                                    <line x1="34" y1="58" x2="326" y2="58" stroke="#E6DFD3" stroke-width="2" />
+                                    <!-- Терморегулятор -->
+                                    <rect x="268" y="36" width="44" height="16" rx="4" fill="#1F2937" />
+                                    <text x="290" y="47.5" text-anchor="middle" fill="#4ADE80" font-size="9" font-family="monospace" font-weight="bold">32.0°</text>
+                                    <!-- Прозрачные дверцы -->
+                                    <rect x="46" y="66" width="268" height="84" rx="6" fill="url(#heroWarmGlow)" stroke="#CBD5E1" stroke-width="1.5" />
+                                    <line x1="180" y1="66" x2="180" y2="150" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 2" />
+                                    <!-- Лампа -->
+                                    <path d="M268 66 L276 80" stroke="#64748B" stroke-width="2.5" stroke-linecap="round" />
+                                    <circle cx="280" cy="85" r="8" fill="#FEF08A" stroke="#F59E0B" stroke-width="1.5" />
+                                    <!-- Сетчатый пол -->
+                                    <line x1="46" y1="144" x2="314" y2="144" stroke="#94A3B8" stroke-width="2" />
+                                    <!-- Вентиляция -->
+                                    <rect x="36" y="158" width="288" height="22" fill="#FAF8F5" />
+                                    <g fill="#FFFFFF" stroke="#B8B0A2" stroke-width="1.5">
+                                        <circle cx="88" cy="169" r="6.5" />
+                                        <circle cx="134" cy="169" r="6.5" />
+                                        <circle cx="180" cy="169" r="6.5" />
+                                        <circle cx="226" cy="169" r="6.5" />
+                                        <circle cx="272" cy="169" r="6.5" />
+                                    </g>
+                                    <g fill="#2D5A3D" opacity="0.65">
+                                        <circle cx="88" cy="169" r="2" />
+                                        <circle cx="134" cy="169" r="2" />
+                                        <circle cx="180" cy="169" r="2" />
+                                        <circle cx="226" cy="169" r="2" />
+                                        <circle cx="272" cy="169" r="2" />
+                                    </g>
+                                    <!-- Выдвижной поддон -->
+                                    <line x1="34" y1="184" x2="326" y2="184" stroke="#E6DFD3" stroke-width="2" />
+                                    <rect x="140" y="191" width="80" height="6" rx="3" fill="#CBD5E1" />
+                                </svg>
+
+                                <div class="mt-4 pt-3 border-t border-cream-200 grid grid-cols-2 gap-2 text-xs text-charcoal-700">
+                                    <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-forest-700"></span>Автообогрев</div>
+                                    <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-forest-700"></span>Прозрачные дверцы</div>
+                                    <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-forest-700"></span>Вентиляция</div>
+                                    <div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-forest-700"></span>Выдвижной поддон</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. МОДЕЛИ БРУДЕРОВ + МНОГОЯРУСНОСТЬ
+             ========================================== -->
+        <section id="models" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Линейка моделей</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Два продуманных размера
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                        Обе модели подходят для гусят, утят, цыплят и других птиц — отличаются шириной и вместимостью.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Модель 1: Средний -->
+                    <article class="bg-white rounded-3xl border border-cream-200 p-6 sm:p-8 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-forest-50 text-forest-800 text-xs font-semibold">
+                                    Компактный вариант
+                                </span>
+                                <span class="text-xs font-medium text-charcoal-700/70">Ш × Г × В</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-charcoal-900">Средний</h3>
+                            <p class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700 tracking-tight">
+                                80 × 60 × 58 см
+                            </p>
+                            <p class="mt-3.5 text-sm sm:text-base text-charcoal-700 leading-relaxed">
+                                Удобен для небольших и средних выводков. Занимает минимум места, аккуратно смотрится в помещении и держит ровное тепло с первых часов.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-5 border-t border-cream-100 grid grid-cols-3 gap-2 text-center">
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Ширина</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">80 см</div>
+                            </div>
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Глубина</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">60 см</div>
+                            </div>
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Высота</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">58 см</div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Модель 2: Стандартный -->
+                    <article class="bg-white rounded-3xl border-2 border-forest-700/25 p-6 sm:p-8 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-3 mb-4">
+                                <span class="px-3.5 py-1 rounded-full bg-forest-700 text-cream-50 text-xs font-semibold">
+                                    Повышенная вместимость
+                                </span>
+                                <span class="text-xs font-medium text-charcoal-700/70">Ш × Г × В</span>
+                            </div>
+                            <h3 class="text-2xl font-bold text-charcoal-900">Стандартный</h3>
+                            <p class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700 tracking-tight">
+                                100 × 60 × 58 см
+                            </p>
+                            <p class="mt-3.5 text-sm sm:text-base text-charcoal-700 leading-relaxed">
+                                Просторная модель для крупных партий и быстрорастущей птицы. Увеличенная ширина даёт больше свободы движения для гусят, утят, бройлеров и цыплят.
+                            </p>
+                        </div>
+
+                        <div class="mt-6 pt-5 border-t border-cream-100 grid grid-cols-3 gap-2 text-center">
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Ширина</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">100 см</div>
+                            </div>
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Глубина</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">60 см</div>
+                            </div>
+                            <div class="bg-cream-50 rounded-2xl py-2.5 px-2">
+                                <div class="text-xs text-charcoal-700/70">Высота</div>
+                                <div class="text-sm font-semibold text-charcoal-900 mt-0.5">58 см</div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Блок про многоярусную установку -->
+                <div class="mt-6 bg-wood-100/80 border border-wood-400/30 rounded-3xl p-6 sm:p-8 flex flex-col md:flex-row items-start md:items-center gap-5">
+                    <div class="w-14 h-14 rounded-2xl bg-white border border-wood-400/30 text-forest-700 flex items-center justify-center shrink-0 shadow-sm">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="4.5" rx="1.2"></rect>
+                            <rect x="3" y="9.75" width="18" height="4.5" rx="1.2"></rect>
+                            <rect x="3" y="16.5" width="18" height="4.5" rx="1.2"></rect>
+                        </svg>
+                    </div>
+                    <div class="space-y-1.5">
+                        <h3 class="text-lg sm:text-xl font-bold text-charcoal-900">
+                            Многоярусная установка (2–4 яруса)
+                        </h3>
+                        <p class="text-sm sm:text-base text-charcoal-700 leading-relaxed">
+                            Брудеры можно ставить не только отдельно, но и <strong>друг на друга в 2–4 яруса</strong> для экономии места. Это позволяет одновременно выращивать несколько выводков или разные виды птицы на небольшой площади.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3B. СХЕМА ЯРУСОВ И РАЗМЕЩЕНИЯ В ПОМЕЩЕНИИ
+             ========================================== -->
+        <section id="tiers" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm p-6 sm:p-10">
+                    <div class="text-center max-w-2xl mx-auto mb-8">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Эргономика помещения</span>
+                        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                            Схема ярусов и размещения в помещении
+                        </h2>
+                        <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                            Переключите количество ярусов и модель, чтобы увидеть высоту стопки и прирост полезной площади без расширения места на полу.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-2 mb-6" id="tierCountGroup">
+                        <button type="button" data-tiers="1" class="tier-count-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">1 ярус</button>
+                        <button type="button" data-tiers="2" class="tier-count-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">2 яруса</button>
+                        <button type="button" data-tiers="3" class="tier-count-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">3 яруса</button>
+                        <button type="button" data-tiers="4" class="tier-count-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">4 яруса</button>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-center gap-2 mb-8" id="tierModelGroup">
+                        <button type="button" data-tier-model="medium" class="tier-model-btn min-h-[42px] px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all cursor-pointer touch-manipulation">«Средний» (80 × 60 см)</button>
+                        <button type="button" data-tier-model="standard" class="tier-model-btn min-h-[42px] px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all cursor-pointer touch-manipulation">«Стандартный» (100 × 60 см)</button>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <!-- Визуальная схема стопки ярусов -->
+                        <div class="lg:col-span-6 bg-cream-50 rounded-2xl border border-cream-200 p-5 sm:p-6">
+                            <div class="flex items-center justify-between text-xs text-charcoal-700/75 mb-3">
+                                <span>Визуальная схема установки</span>
+                                <span id="tierFloorBadge" class="font-semibold text-forest-800">На полу: 0.60 м²</span>
+                            </div>
+                            <div id="tierStackVisual" class="min-h-[230px] flex flex-col justify-end items-center gap-2 py-2 px-3 rounded-2xl bg-white border border-cream-200"></div>
+                            <div class="mt-3 pt-3 border-t border-cream-200 flex items-center justify-between text-xs text-charcoal-700">
+                                <span>Место на полу не расширяется при добавлении ярусов</span>
+                                <span id="tierHeightPill" class="px-2.5 py-1 rounded-xl bg-forest-50 text-forest-800 font-semibold">Высота: 58 см</span>
+                            </div>
+                        </div>
+
+                        <!-- Метрики и сценарии размещения -->
+                        <div class="lg:col-span-6 space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                                <div class="bg-cream-50 rounded-2xl border border-cream-200 p-4">
+                                    <div class="text-xs font-medium text-charcoal-700/75">Высота стойки</div>
+                                    <div id="tierTotalHeight" class="mt-1 text-2xl font-bold text-charcoal-900">58 см</div>
+                                    <div id="tierCeilingHint" class="mt-1 text-xs text-forest-700 font-medium">Подойдёт даже для низкого помещения</div>
+                                </div>
+
+                                <div class="bg-forest-50 rounded-2xl border border-forest-100 p-4">
+                                    <div class="text-xs font-medium text-forest-800/80">Полезная площадь</div>
+                                    <div id="tierUsableArea" class="mt-1 text-2xl font-bold text-forest-800">0.60 м²</div>
+                                    <div id="tierFloorFixed" class="mt-1 text-xs text-forest-800/80">Занимает на полу: 0.60 м²</div>
+                                </div>
+                            </div>
+
+                            <div class="bg-wood-100/70 rounded-2xl border border-wood-400/30 p-4 space-y-2">
+                                <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-900">
+                                    Как удобно использовать ярусы
+                                </div>
+                                <p id="tierScenarioText" class="text-sm text-charcoal-700 leading-relaxed">
+                                    Отдельный брудер удобно поставить на стол, тумбу или пол в тёплом помещении.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3C. КАТАЛОГ МОДЕЛЕЙ И КОМПЛЕКТОВ (FIRESTORE products)
+             ========================================== -->
+        <section id="catalog" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Актуальные позиции</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Каталог брудеров и комплектов
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                        Выберите подходящую позицию и перейдите к заявке — модель автоматически подставится в форму.
+                    </p>
+                </div>
+
+                <div id="publicCatalogGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. ФОТОГАЛЕРЕЯ С LIGHTBOX
+             ========================================== -->
+        <section id="gallery" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Галерея</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Внешний вид и детали
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                        Нажмите на любое изображение, чтобы рассмотреть его на весь экран.
+                    </p>
+                </div>
+
+                <div id="galleryGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. КОМПЛЕКТАЦИЯ (ЧЕК-ЛИСТ)
+             ========================================== -->
+        <section id="equipment" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Готово к запуску</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Что входит в комплектацию
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                        Всё уже установлено внутри — достаточно включить в розетку и задать нужную температуру.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Автоматический обогрев</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Мягко и равномерно прогревает внутреннее пространство без перепадов.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Цифровой терморегулятор</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Точно поддерживает заданный режим круглосуточно без вашего постоянного участия.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Освещение</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Комфортный спокойный свет помогает птенцам быстрее освоиться и находить корм.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Продуманная вентиляция</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Постоянный приток свежего воздуха без сквозняков и лишней сырости.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Прозрачные дверцы</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Удобный обзор позволяет наблюдать за птенцами, не выпуская тепло наружу.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 shadow-sm flex items-start gap-4">
+                        <div class="w-10 h-10 rounded-2xl bg-forest-50 text-forest-700 flex items-center justify-center shrink-0">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-charcoal-900 text-base">Сетчатый пол и выдвижной поддон</h3>
+                            <p class="mt-1.5 text-sm text-charcoal-700 leading-relaxed">Птица остаётся в чистоте и сухости, а уборка занимает всего пару минут.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. ИНТЕРАКТИВНЫЙ КАЛЬКУЛЯТОР ВМЕСТИМОСТИ
+             ========================================== -->
+        <section id="calculator" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm p-6 sm:p-10">
+                    <div class="text-center max-w-2xl mx-auto mb-8">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Подбор размера</span>
+                        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                            Калькулятор вместимости
+                        </h2>
+                        <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                            Выберите вид птицы, возраст и количество голов — расчёт сразу подскажет оптимальную модель.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                        <div class="lg:col-span-7 space-y-6">
+                            <div>
+                                <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-2.5">
+                                    1. Вид птицы
+                                </div>
+                                <div class="flex flex-wrap gap-2" id="calcBirdGroup">
+                                    <button type="button" data-bird="chicks" class="calc-bird-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Цыплята</button>
+                                    <button type="button" data-bird="broilers" class="calc-bird-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Бройлеры</button>
+                                    <button type="button" data-bird="waterfowl" class="calc-bird-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Утята / гусята</button>
+                                    <button type="button" data-bird="quail" class="calc-bird-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Перепела</button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-2.5">
+                                    2. Возраст в брудере
+                                </div>
+                                <div class="grid grid-cols-3 gap-2" id="calcAgeGroup">
+                                    <button type="button" data-age="0-7d" class="calc-age-btn min-h-[44px] px-3 py-2.5 rounded-2xl text-xs sm:text-sm font-medium border transition-all text-center cursor-pointer touch-manipulation">0–7 дней</button>
+                                    <button type="button" data-age="8-14d" class="calc-age-btn min-h-[44px] px-3 py-2.5 rounded-2xl text-xs sm:text-sm font-medium border transition-all text-center cursor-pointer touch-manipulation">8–14 дней</button>
+                                    <button type="button" data-age="15-21d" class="calc-age-btn min-h-[44px] px-3 py-2.5 rounded-2xl text-xs sm:text-sm font-medium border transition-all text-center cursor-pointer touch-manipulation">15–21 день</button>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+                                    <label for="calcQtyRange" class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                        3. Количество голов
+                                    </label>
+                                    <div class="flex items-center gap-2">
+                                        <button type="button" id="calcQtyMinus" aria-label="Уменьшить количество голов" class="w-11 h-11 rounded-xl bg-cream-100 hover:bg-cream-200 active:scale-95 border border-cream-200 text-charcoal-900 font-bold text-lg flex items-center justify-center transition-all cursor-pointer touch-manipulation">
+                                            −
+                                        </button>
+                                        <div class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-cream-50 border border-cream-200">
+                                            <input
+                                                id="calcQtyNumber"
+                                                type="number"
+                                                min="10"
+                                                max="250"
+                                                value="60"
+                                                aria-label="Количество голов"
+                                                class="w-14 bg-transparent text-center font-bold text-forest-800 text-base focus:outline-none"
+                                            />
+                                            <span class="text-xs sm:text-sm text-charcoal-700">гол.</span>
+                                        </div>
+                                        <button type="button" id="calcQtyPlus" aria-label="Увеличить количество голов" class="w-11 h-11 rounded-xl bg-cream-100 hover:bg-cream-200 active:scale-95 border border-cream-200 text-charcoal-900 font-bold text-lg flex items-center justify-center transition-all cursor-pointer touch-manipulation">
+                                            +
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <input
+                                    id="calcQtyRange"
+                                    type="range"
+                                    min="10"
+                                    max="250"
+                                    step="1"
+                                    value="60"
+                                    class="w-full h-3 bg-cream-200 rounded-lg appearance-none cursor-pointer accent-forest-700 touch-manipulation"
+                                />
+                                <div class="flex justify-between text-xs text-charcoal-700/60 mt-1.5">
+                                    <span>10</span>
+                                    <span>80</span>
+                                    <span>160</span>
+                                    <span>250</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-5">
+                            <div class="bg-forest-700 text-cream-50 rounded-3xl p-6 sm:p-7 space-y-4 shadow-sm">
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest-800 text-forest-100 text-xs font-semibold">
+                                    Рекомендация
+                                </div>
+
+                                <h3 id="calcResultTitle" class="text-xl sm:text-2xl font-bold leading-snug">
+                                    1 брудер «Стандартный» (100 см)
+                                </h3>
+
+                                <p id="calcResultDesc" class="text-sm text-forest-100/95 leading-relaxed">
+                                    Комфортное размещение с запасом места у кормушки и поилки.
+                                </p>
+
+                                <div class="pt-4 border-t border-white/15 space-y-2.5 text-xs sm:text-sm">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="text-forest-100/85">«Средний» (80 × 60 × 58 см):</span>
+                                        <span id="calcCapMedium" class="font-semibold text-white shrink-0">до 45 гол.</span>
+                                    </div>
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="text-forest-100/85">«Стандартный» (100 × 60 × 58 см):</span>
+                                        <span id="calcCapStandard" class="font-semibold text-white shrink-0">до 60 гол.</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. ИНТЕРАКТИВНАЯ ПАМЯТКА ПО ТЕМПЕРАТУРЕ
+             ========================================== -->
+        <section id="temperature" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Шпаргалка птицевода</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Памятка по температурному режиму
+                    </h2>
+                    <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                        Ориентировочные значения для настройки терморегулятора по неделям.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-2 mb-6" id="tempTabs">
+                    <button type="button" data-temp-bird="chicks" class="temp-tab-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Цыплята</button>
+                    <button type="button" data-temp-bird="broilers" class="temp-tab-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Бройлеры</button>
+                    <button type="button" data-temp-bird="waterfowl" class="temp-tab-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Утята / гусята</button>
+                    <button type="button" data-temp-bird="quail" class="temp-tab-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation">Перепела</button>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm overflow-hidden">
+                    <div class="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 lg:divide-x divide-cream-200">
+                        <div class="p-5 sm:p-6 text-center">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/70">1-я неделя</div>
+                            <div id="tempW1" class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700">32–34 °C</div>
+                            <div class="mt-1 text-xs text-charcoal-700/70">Старт после вывода</div>
+                        </div>
+                        <div class="p-5 sm:p-6 text-center border-l border-cream-200 lg:border-l-0">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/70">2-я неделя</div>
+                            <div id="tempW2" class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700">28–30 °C</div>
+                            <div class="mt-1 text-xs text-charcoal-700/70">Плавное снижение</div>
+                        </div>
+                        <div class="p-5 sm:p-6 text-center">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/70">3-я неделя</div>
+                            <div id="tempW3" class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700">24–26 °C</div>
+                            <div class="mt-1 text-xs text-charcoal-700/70">Активный рост</div>
+                        </div>
+                        <div class="p-5 sm:p-6 text-center border-l border-cream-200 lg:border-l-0">
+                            <div class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/70">4-я неделя</div>
+                            <div id="tempW4" class="mt-2 text-2xl sm:text-3xl font-bold text-forest-700">20–22 °C</div>
+                            <div class="mt-1 text-xs text-charcoal-700/70">Адаптация к пересадке</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-4 bg-forest-50 border border-forest-100 rounded-2xl p-4 sm:p-5 flex items-start gap-3">
+                    <svg class="w-5 h-5 text-forest-700 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    <p id="tempTip" class="text-sm text-forest-900 leading-relaxed"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7B. ПОДГОТОВКА К ПРИЁМУ ПТЕНЦОВ (ЗА 24 ЧАСА)
+             ========================================== -->
+        <section id="prep24h" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm p-6 sm:p-10">
+                    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+                        <div>
+                            <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Пошаговый запуск</span>
+                            <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                                Подготовка к приёму птенцов (за 24 часа до вывода)
+                            </h2>
+                            <p class="mt-2 text-sm sm:text-base text-charcoal-700 max-w-2xl">
+                                Отмечайте выполненные этапы перед заселением молодняка — так брудер будет прогрет и готов к приёму партии.
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 shrink-0">
+                            <span id="prepCounterBadge" class="px-4 py-2 rounded-2xl bg-forest-50 border border-forest-100 text-forest-800 text-xs sm:text-sm font-bold">
+                                Готово: 0 из 5
+                            </span>
+                            <button type="button" id="prepResetBtn" class="min-h-[38px] px-3.5 py-2 rounded-xl bg-cream-100 hover:bg-cream-200 text-charcoal-700 text-xs font-semibold transition-colors cursor-pointer touch-manipulation">
+                                Сбросить
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="prepChecklist" class="space-y-2.5">
+                        <button type="button" data-prep-idx="0" aria-pressed="false" class="prep-item-btn w-full text-left p-4 rounded-2xl border border-cream-200 bg-cream-50/70 hover:bg-cream-100/70 transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation">
+                            <span class="prep-box w-6 h-6 rounded-lg border-2 border-cream-200 bg-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold text-white transition-colors">✓</span>
+                            <div class="min-w-0">
+                                <div class="font-semibold text-charcoal-900 text-sm sm:text-base">1. Очистить и просушить корпус, сетку и поддон</div>
+                                <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Убедитесь, что внутри сухо, нет лишней пыли и посторонних запахов перед запуском обогрева.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" data-prep-idx="1" aria-pressed="false" class="prep-item-btn w-full text-left p-4 rounded-2xl border border-cream-200 bg-cream-50/70 hover:bg-cream-100/70 transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation">
+                            <span class="prep-box w-6 h-6 rounded-lg border-2 border-cream-200 bg-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold text-white transition-colors">✓</span>
+                            <div class="min-w-0">
+                                <div class="font-semibold text-charcoal-900 text-sm sm:text-base">2. Включить обогрев и выйти на стартовую температуру за 12–24 часа</div>
+                                <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Прогрейте стенки и сетчатый пол заранее, чтобы птенцы попали в стабильное тепло без холодного старта.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" data-prep-idx="2" aria-pressed="false" class="prep-item-btn w-full text-left p-4 rounded-2xl border border-cream-200 bg-cream-50/70 hover:bg-cream-100/70 transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation">
+                            <span class="prep-box w-6 h-6 rounded-lg border-2 border-cream-200 bg-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold text-white transition-colors">✓</span>
+                            <div class="min-w-0">
+                                <div class="font-semibold text-charcoal-900 text-sm sm:text-base">3. Проверить освещение и вентиляционные отверстия</div>
+                                <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Убедитесь, что свет работает ровно, а приток свежего воздуха настроен без сквозняков.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" data-prep-idx="3" aria-pressed="false" class="prep-item-btn w-full text-left p-4 rounded-2xl border border-cream-200 bg-cream-50/70 hover:bg-cream-100/70 transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation">
+                            <span class="prep-box w-6 h-6 rounded-lg border-2 border-cream-200 bg-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold text-white transition-colors">✓</span>
+                            <div class="min-w-0">
+                                <div class="font-semibold text-charcoal-900 text-sm sm:text-base">4. Расставить кормушки и поилки в зоне свободного доступа</div>
+                                <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Вода должна быть чистой и не перегретой, а корм — рассыпан удобно для первых часов после вылупления.</p>
+                            </div>
+                        </button>
+
+                        <button type="button" data-prep-idx="4" aria-pressed="false" class="prep-item-btn w-full text-left p-4 rounded-2xl border border-cream-200 bg-cream-50/70 hover:bg-cream-100/70 transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation">
+                            <span class="prep-box w-6 h-6 rounded-lg border-2 border-cream-200 bg-white flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold text-white transition-colors">✓</span>
+                            <div class="min-w-0">
+                                <div class="font-semibold text-charcoal-900 text-sm sm:text-base">5. Проверить плавность хода выдвижного поддона</div>
+                                <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Убедитесь, что поддон легко выдвигается и возвращается на место для быстрой ежедневной уборки.</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="mt-5 bg-wood-100/80 border border-wood-400/30 rounded-2xl p-4 sm:p-5 flex items-start gap-3">
+                        <svg class="w-5 h-5 text-wood-600 shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        </svg>
+                        <p class="text-sm text-charcoal-900 leading-relaxed">
+                            <strong>Важно при рассадке молодняка:</strong> следите за поведением птицы и чистотой поддона — если молодняк сбивается в плотную кучу или пищит, добавьте 1–2 °C, а при активности у краёв и открытых клювах слегка снизьте температуру и регулярно очищайте поддон, чтобы в брудере оставалось сухо и свежо.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             8. СРАВНЕНИЕ: НАШ БРУДЕР VS КОРОБКА И ДЕРЕВО
+             ========================================== -->
+        <section id="comparison" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-5xl mx-auto">
+                <div class="text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Наглядная разница</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Наш брудер против коробки и дерева
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-forest-700 text-cream-50 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-forest-800 text-forest-100 text-xs font-semibold">
+                            Наш брудер собственного производства
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <div class="font-semibold text-sm sm:text-base">Лёгкая мойка и гигиена</div>
+                                    <p class="text-xs sm:text-sm text-forest-100/90 mt-0.5">Гладкий корпус легко моется и дезинфицируется, а выдвижной поддон экономит время каждый день.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <div class="font-semibold text-sm sm:text-base">Без сырости и запахов</div>
+                                    <p class="text-xs sm:text-sm text-forest-100/90 mt-0.5">Стенки не впитывают влагу и запахи, что особенно важно для утят и гусят.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <div class="font-semibold text-sm sm:text-base">Стабильное тепло без сквозняков</div>
+                                    <p class="text-xs sm:text-sm text-forest-100/90 mt-0.5">Корпус хорошо держит тепло, а цифровой терморегулятор сам следит за температурой.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <div class="font-semibold text-sm sm:text-base">Долгий срок службы</div>
+                                    <p class="text-xs sm:text-sm text-forest-100/90 mt-0.5">Не разбухает, не рассыхается и спокойно служит много сезонов подряд.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-forest-600 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                                <div>
+                                    <div class="font-semibold text-sm sm:text-base">Удобное наблюдение</div>
+                                    <p class="text-xs sm:text-sm text-forest-100/90 mt-0.5">Через прозрачные дверцы сразу видно поведение птенцов, наличие корма и воды.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-3xl border border-cream-200 p-6 sm:p-8 shadow-sm space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-cream-100 text-charcoal-700 text-xs font-semibold">
+                            Картонная коробка или деревянный ящик
+                        </div>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-cream-200 text-charcoal-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                                <div>
+                                    <div class="font-semibold text-charcoal-900 text-sm sm:text-base">Сложная уборка</div>
+                                    <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Приходится постоянно менять подстилку вручную, а качественно продезинфицировать почти невозможно.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-cream-200 text-charcoal-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                                <div>
+                                    <div class="font-semibold text-charcoal-900 text-sm sm:text-base">Впитывают влагу и запахи</div>
+                                    <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Картон быстро размокает, а дерево накапливает неприятный запах и сырость.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-cream-200 text-charcoal-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                                <div>
+                                    <div class="font-semibold text-charcoal-900 text-sm sm:text-base">Перепады температуры</div>
+                                    <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Без автоматики легко перегреть или застудить птенцов, особенно ночью.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-cream-200 text-charcoal-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                                <div>
+                                    <div class="font-semibold text-charcoal-900 text-sm sm:text-base">Быстрый износ</div>
+                                    <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Теряют форму и внешний вид уже после одного-двух выводков.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="w-6 h-6 rounded-full bg-cream-200 text-charcoal-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✕</span>
+                                <div>
+                                    <div class="font-semibold text-charcoal-900 text-sm sm:text-base">Закрытый обзор</div>
+                                    <p class="text-xs sm:text-sm text-charcoal-700 mt-0.5">Чтобы проверить птицу, нужно постоянно открывать верх и выпускать тёплый воздух.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             9. ЧАСТЫЕ ВОПРОСЫ (FAQ АККОРДЕОН)
+             ========================================== -->
+        <section id="faq" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8 sm:mb-10">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Вопросы и ответы</span>
+                    <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                        Частые вопросы
+                    </h2>
+                </div>
+
+                <div class="space-y-3" id="faqList">
+                    <div class="faq-item bg-white rounded-2xl border border-cream-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-trigger w-full min-h-[56px] text-left px-5 sm:px-6 py-4 flex items-center justify-between gap-4 font-semibold text-charcoal-900 hover:bg-cream-50/70 transition-colors cursor-pointer touch-manipulation" aria-expanded="false">
+                            <span class="text-sm sm:text-base">Для какой птицы подходят брудеры?</span>
+                            <svg class="faq-icon w-5 h-5 text-forest-700 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-5 sm:px-6 pb-5 text-sm sm:text-base text-charcoal-700 leading-relaxed border-t border-cream-100 pt-3">
+                            Брудеры универсальны и подходят для гусят, утят, цыплят, бройлеров, перепелов, индюшат и других птиц с первых суток жизни.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-white rounded-2xl border border-cream-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-trigger w-full min-h-[56px] text-left px-5 sm:px-6 py-4 flex items-center justify-between gap-4 font-semibold text-charcoal-900 hover:bg-cream-50/70 transition-colors cursor-pointer touch-manipulation" aria-expanded="false">
+                            <span class="text-sm sm:text-base">Можно ли ставить брудеры друг на друга?</span>
+                            <svg class="faq-icon w-5 h-5 text-forest-700 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-5 sm:px-6 pb-5 text-sm sm:text-base text-charcoal-700 leading-relaxed border-t border-cream-100 pt-3">
+                            Да, конструкция позволяет устанавливать брудеры в 2–4 яруса. Это значительно экономит площадь помещения при выращивании нескольких выводков.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-white rounded-2xl border border-cream-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-trigger w-full min-h-[56px] text-left px-5 sm:px-6 py-4 flex items-center justify-between gap-4 font-semibold text-charcoal-900 hover:bg-cream-50/70 transition-colors cursor-pointer touch-manipulation" aria-expanded="false">
+                            <span class="text-sm sm:text-base">Сложно ли мыть и убирать внутри?</span>
+                            <svg class="faq-icon w-5 h-5 text-forest-700 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-5 sm:px-6 pb-5 text-sm sm:text-base text-charcoal-700 leading-relaxed border-t border-cream-100 pt-3">
+                            Ежедневная уборка сводится к очистке выдвижного поддона — это занимает пару минут и не тревожит птицу. После партии гладкие влагостойкие поверхности легко моются и обрабатываются.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-white rounded-2xl border border-cream-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-trigger w-full min-h-[56px] text-left px-5 sm:px-6 py-4 flex items-center justify-between gap-4 font-semibold text-charcoal-900 hover:bg-cream-50/70 transition-colors cursor-pointer touch-manipulation" aria-expanded="false">
+                            <span class="text-sm sm:text-base">Что уже установлено в брудере?</span>
+                            <svg class="faq-icon w-5 h-5 text-forest-700 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-5 sm:px-6 pb-5 text-sm sm:text-base text-charcoal-700 leading-relaxed border-t border-cream-100 pt-3">
+                            В комплектацию входят автоматический обогрев, цифровой терморегулятор, освещение, продуманная вентиляция, прозрачные дверцы, сетчатый пол и выдвижной поддон.
+                        </div>
+                    </div>
+
+                    <div class="faq-item bg-white rounded-2xl border border-cream-200 overflow-hidden shadow-sm">
+                        <button type="button" class="faq-trigger w-full min-h-[56px] text-left px-5 sm:px-6 py-4 flex items-center justify-between gap-4 font-semibold text-charcoal-900 hover:bg-cream-50/70 transition-colors cursor-pointer touch-manipulation" aria-expanded="false">
+                            <span class="text-sm sm:text-base">Как выбрать между 80 см и 100 см?</span>
+                            <svg class="faq-icon w-5 h-5 text-forest-700 shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+                        <div class="faq-content hidden px-5 sm:px-6 pb-5 text-sm sm:text-base text-charcoal-700 leading-relaxed border-t border-cream-100 pt-3">
+                            «Средний» (80 × 60 × 58 см) хорошо подходит для небольших партий, а «Стандартный» (100 × 60 × 58 см) даёт заметный запас пространства для крупных выводков. Удобнее всего проверить расчёт в калькуляторе выше.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             10. ФОРМА «НАПИСАТЬ НАМ НАПРЯМУЮ»
+             ========================================== -->
+        <section id="contact" class="py-10 sm:py-14 px-4 sm:px-6">
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white rounded-3xl border border-cream-200 shadow-sm p-6 sm:p-10">
+                    <div class="text-center mb-7">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-forest-700">Обратная связь</span>
+                        <h2 class="mt-2 text-2xl sm:text-3xl font-bold text-charcoal-900 tracking-tight">
+                            Написать нам напрямую
+                        </h2>
+                        <p class="mt-2.5 text-sm sm:text-base text-charcoal-700">
+                            Задайте вопрос о моделях, сроках или комплектации — сообщение придёт напрямую ко мне, и я свяжусь с вами.
+                        </p>
+                    </div>
+
+                    <form id="contactForm" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="visitorName" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-1.5">
+                                    Имя *
+                                </label>
+                                <input
+                                    id="visitorName"
+                                    type="text"
+                                    required
+                                    maxlength="80"
+                                    placeholder="Как к вам обращаться"
+                                    class="w-full px-4 py-3 rounded-2xl border border-cream-200 bg-cream-50 text-sm sm:text-base text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700 focus:bg-white transition"
+                                />
+                            </div>
+                            <div>
+                                <label for="visitorContact" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-1.5">
+                                    Контакт для ответа *
+                                </label>
+                                <input
+                                    id="visitorContact"
+                                    type="text"
+                                    required
+                                    maxlength="120"
+                                    placeholder="Телефон или другой удобный контакт"
+                                    class="w-full px-4 py-3 rounded-2xl border border-cream-200 bg-cream-50 text-sm sm:text-base text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700 focus:bg-white transition"
+                                />
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="visitorMessage" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-1.5">
+                                Ваш вопрос *
+                            </label>
+                            <textarea
+                                id="visitorMessage"
+                                rows="4"
+                                required
+                                maxlength="1500"
+                                placeholder="Напишите, какая модель интересует, для какой птицы или задайте любой вопрос..."
+                                class="w-full px-4 py-3 rounded-2xl border border-cream-200 bg-cream-50 text-sm sm:text-base text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700 focus:bg-white transition resize-y"
+                            ></textarea>
+                        </div>
+
+                        <p id="contactError" class="hidden text-sm font-medium text-red-600 text-center bg-red-50 border border-red-100 rounded-xl p-2.5"></p>
+
+                        <button
+                            id="contactSubmitBtn"
+                            type="submit"
+                            class="w-full min-h-[48px] py-3.5 px-6 rounded-2xl bg-forest-700 hover:bg-forest-800 active:scale-[0.99] disabled:opacity-60 text-cream-50 font-semibold text-sm sm:text-base shadow-sm transition-all cursor-pointer touch-manipulation"
+                        >
+                            Отправить
+                        </button>
+                    </form>
+
+                    <!-- Экран успеха -->
+                    <div id="contactSuccess" class="hidden text-center py-6 space-y-4">
+                        <div class="w-14 h-14 mx-auto rounded-full bg-forest-50 text-forest-700 flex items-center justify-center">
+                            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="20 6 9 17 4 12"></polyline>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-charcoal-900">Сообщение отправлено!</h3>
+                            <p class="mt-1.5 text-sm sm:text-base text-charcoal-700">
+                                Спасибо за обращение — я свяжусь с вами в ближайшее время.
+                            </p>
+                        </div>
+                        <button
+                            id="sendAnotherBtn"
+                            type="button"
+                            class="inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-2xl bg-cream-100 hover:bg-cream-200/80 active:scale-[0.99] text-charcoal-900 text-sm font-semibold transition-all cursor-pointer touch-manipulation"
+                        >
+                            Написать ещё сообщение
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         11. ФУТЕР (СКРЫТЫЙ ВХОД ПО 5 НАЖАТИЯМ)
+         ========================================== -->
+    <footer class="mt-8 border-t border-cream-200 bg-cream-100/60">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 text-center">
+            <button
+                id="secretFooterTrigger"
+                type="button"
+                class="inline-block text-sm text-charcoal-700/85 select-none cursor-default py-3 px-4 rounded-xl focus:outline-none touch-manipulation"
+            >
+                © Брудеры собственного производства
+            </button>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         МОДАЛЬНОЕ ОКНО LIGHTBOX
+         ========================================== -->
+    <div id="lightboxModal" class="fixed inset-0 z-40 hidden items-center justify-center p-4 bg-charcoal-900/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+        <div id="lightboxDialog" class="relative bg-white rounded-3xl max-w-3xl w-full overflow-hidden shadow-2xl border border-cream-200">
+            <div class="px-5 py-3.5 bg-cream-50 border-b border-cream-200 flex items-center justify-between gap-4">
+                <div class="min-w-0">
+                    <h3 id="lightboxTitle" class="font-bold text-charcoal-900 text-sm sm:text-base truncate"></h3>
+                    <p id="lightboxSubtitle" class="text-xs text-charcoal-700 truncate"></p>
+                </div>
+                <button type="button" id="closeLightboxBtn" class="w-10 h-10 rounded-xl text-charcoal-700 hover:bg-cream-200/80 flex items-center justify-center transition-colors shrink-0 cursor-pointer touch-manipulation" aria-label="Закрыть фото">
+                    <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div id="lightboxBody" class="bg-cream-100 p-4 sm:p-6 flex items-center justify-center max-h-[75vh] overflow-auto"></div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         СКРЫТАЯ ПАНЕЛЬ ВЛАДЕЛЬЦА
+         ========================================== -->
+    <div id="ownerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-charcoal-900/65 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="ownerModalTitle">
+        <div id="ownerDialog" class="bg-white rounded-3xl border border-cream-200 shadow-2xl w-full max-w-2xl overflow-hidden flex flex-col max-h-[90vh]">
+            <div class="px-5 sm:px-6 py-4 bg-cream-50 border-b border-cream-200 flex items-center justify-between gap-3 shrink-0">
+                <div class="min-w-0">
+                    <h3 id="ownerModalTitle" class="text-base font-bold text-charcoal-900">
+                        Панель владельца
+                    </h3>
+                    <p id="ownerEmailSubtitle" class="hidden text-xs text-forest-700 font-medium truncate"></p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button type="button" id="ownerLogoutBtn" class="hidden min-h-[38px] px-3.5 py-1.5 rounded-xl bg-white border border-cream-200 hover:bg-red-50 hover:text-red-700 hover:border-red-200 text-xs font-semibold text-charcoal-700 transition-colors cursor-pointer touch-manipulation">
+                        Выйти
+                    </button>
+                    <button type="button" id="closeOwnerModal" class="w-10 h-10 rounded-xl text-charcoal-700 hover:bg-cream-200/70 flex items-center justify-center transition-colors cursor-pointer touch-manipulation" aria-label="Закрыть панель владельца">
+                        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Экран авторизации владельца (вход по Email и паролю, без регистрации) -->
+            <div id="authView" class="p-6 sm:p-8 space-y-5 max-w-md mx-auto w-full overflow-y-auto">
+                <div class="text-center space-y-1.5">
+                    <h4 class="text-base sm:text-lg font-bold text-charcoal-900">Вход владельца</h4>
+                    <p class="text-xs sm:text-sm text-charcoal-700 leading-relaxed">
+                        Введите Email и пароль владельца, чтобы открыть статистику просмотров, заявки, каталог и фото.
+                    </p>
+                </div>
+
+                <form id="ownerAuthForm" class="space-y-4">
+                    <div>
+                        <label for="ownerEmailInput" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-1.5">
+                            Email владельца
+                        </label>
+                        <input
+                            id="ownerEmailInput"
+                            type="email"
+                            autocomplete="email"
+                            value=""
+                            placeholder="Введите email"
+                            class="w-full px-4 py-3 rounded-2xl border border-cream-200 bg-cream-50 text-sm sm:text-base text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700 focus:bg-white transition"
+                            required
+                        />
+                    </div>
+
+                    <div>
+                        <label for="ownerPasswordInput" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-1.5">
+                            Пароль
+                        </label>
+                        <input
+                            id="ownerPasswordInput"
+                            type="password"
+                            autocomplete="current-password"
+                            minlength="6"
+                            placeholder="Введите пароль"
+                            class="w-full px-4 py-3 rounded-2xl border border-cream-200 bg-cream-50 text-sm sm:text-base text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700 focus:bg-white transition"
+                            required
+                        />
+                    </div>
+
+                    <p id="authErrorMsg" class="hidden text-xs sm:text-sm font-medium text-red-600 text-center bg-red-50 border border-red-100 rounded-xl p-2.5"></p>
+
+                    <button id="ownerAuthSubmitBtn" type="submit" class="w-full min-h-[48px] py-3 px-4 rounded-2xl bg-forest-700 hover:bg-forest-800 disabled:opacity-60 text-cream-50 font-semibold text-sm sm:text-base transition-colors cursor-pointer touch-manipulation">
+                        Войти
+                    </button>
+                </form>
+            </div>
+
+            <!-- Рабочая область панели владельца (4 вкладки) -->
+            <div id="adminView" class="hidden flex-col flex-1 min-h-0">
+                <div class="px-4 sm:px-6 pt-3 pb-0 bg-cream-50/70 border-b border-cream-200 flex gap-2 overflow-x-auto shrink-0">
+                    <button type="button" data-admin-tab="views" class="admin-tab-btn min-h-[42px] px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 transition-colors whitespace-nowrap cursor-pointer touch-manipulation">
+                        Просмотры
+                    </button>
+                    <button type="button" data-admin-tab="messages" class="admin-tab-btn min-h-[42px] px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 transition-colors whitespace-nowrap flex items-center gap-1.5 cursor-pointer touch-manipulation">
+                        <span>Сообщения</span>
+                        <span id="unreadBadge" class="hidden px-2 py-0.5 rounded-full bg-forest-700 text-white text-[11px] font-bold">0</span>
+                    </button>
+                    <button type="button" data-admin-tab="catalog" class="admin-tab-btn min-h-[42px] px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 transition-colors whitespace-nowrap cursor-pointer touch-manipulation">
+                        Каталог
+                    </button>
+                    <button type="button" data-admin-tab="photos" class="admin-tab-btn min-h-[42px] px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 transition-colors whitespace-nowrap cursor-pointer touch-manipulation">
+                        Фото и правила
+                    </button>
+                </div>
+
+                <div class="p-5 sm:p-6 overflow-y-auto flex-1 space-y-5">
+                    <!-- Вкладка 1: Просмотры -->
+                    <div id="adminTabViews" class="space-y-5">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="bg-forest-50 border border-forest-100 rounded-2xl p-4 text-center">
+                                <div class="text-xs font-medium text-forest-800/80">Всего просмотров</div>
+                                <div id="statTotalViews" class="mt-1 text-3xl font-bold text-forest-800">0</div>
+                            </div>
+                            <div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 text-center">
+                                <div class="text-xs font-medium text-charcoal-700/80">За сегодня</div>
+                                <div id="statTodayViews" class="mt-1 text-3xl font-bold text-charcoal-900">0</div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h4 class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80 mb-2.5">
+                                Последние 20 визитов
+                            </h4>
+                            <ul id="statRecentList" class="space-y-1.5 text-sm text-charcoal-700 bg-cream-50 rounded-2xl border border-cream-200 p-3">
+                                <li class="text-charcoal-700/60 text-xs text-center py-3">Пока нет записанных визитов.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Вкладка 2: Сообщения -->
+                    <div id="adminTabMessages" class="hidden space-y-3">
+                        <div class="flex items-center justify-between">
+                            <h4 class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                Входящие вопросы
+                            </h4>
+                            <span id="messagesTotalLabel" class="text-xs text-charcoal-700/70">Всего: 0</span>
+                        </div>
+                        <div id="messagesList" class="space-y-3">
+                            <p class="text-sm text-charcoal-700/60 text-center py-6 bg-cream-50 rounded-2xl border border-cream-200">
+                                Пока нет входящих сообщений.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Вкладка 3: Управление каталогом -->
+                    <div id="adminTabCatalog" class="hidden space-y-6">
+                        <div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 space-y-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <h4 id="catalogFormTitle" class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                    Добавить позицию в каталог
+                                </h4>
+                                <button type="button" id="cancelCatalogEditBtn" class="hidden text-xs font-semibold text-charcoal-700 hover:text-charcoal-900 underline cursor-pointer">
+                                    Отменить правку
+                                </button>
+                            </div>
+
+                            <form id="catalogItemForm" class="space-y-3">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                    <input
+                                        id="catItemName"
+                                        type="text"
+                                        required
+                                        maxlength="80"
+                                        placeholder="Название (например, Брудер «Средний»)"
+                                        class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                    />
+                                    <input
+                                        id="catItemPrice"
+                                        type="text"
+                                        required
+                                        maxlength="40"
+                                        placeholder="Цена (например, 8 500 ₽)"
+                                        class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                    />
+                                </div>
+
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                    <input
+                                        id="catItemDims"
+                                        type="text"
+                                        maxlength="60"
+                                        placeholder="Габариты (например, 80 × 60 × 58 см)"
+                                        class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                    />
+                                    <select
+                                        id="catItemStatus"
+                                        class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                    >
+                                        <option value="В наличии">В наличии</option>
+                                        <option value="Под заказ">Под заказ</option>
+                                        <option value="Нет в наличии">Нет в наличии</option>
+                                    </select>
+                                </div>
+
+                                <textarea
+                                    id="catItemDesc"
+                                    rows="2"
+                                    maxlength="400"
+                                    placeholder="Описание комплектации или особенностей..."
+                                    class="w-full px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                ></textarea>
+
+                                <div class="flex items-center gap-3">
+                                    <button type="submit" id="saveCatalogItemBtn" class="min-h-[42px] px-4 py-2.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-cream-50 text-xs sm:text-sm font-semibold transition-colors cursor-pointer touch-manipulation">
+                                        Сохранить в каталог
+                                    </button>
+                                    <span id="catalogAdminStatus" class="text-xs font-medium text-forest-700"></span>
+                                </div>
+                            </form>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <h4 class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                Текущие позиции каталога
+                            </h4>
+                            <div id="adminCatalogList" class="space-y-2.5"></div>
+                        </div>
+                    </div>
+
+                    <!-- Вкладка 4: Фото и безопасность -->
+                    <div id="adminTabPhotos" class="hidden space-y-6">
+                        <div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 space-y-3">
+                            <div>
+                                <h4 class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                    Добавить фото в галерею (до 3 шт.)
+                                </h4>
+                                <p class="text-xs text-charcoal-700/75 mt-1">
+                                    Изображение автоматически сжимается через canvas и сразу отображается в галерее сайта.
+                                </p>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <input
+                                    id="newPhotoTitle"
+                                    type="text"
+                                    maxlength="60"
+                                    placeholder="Название (например, Модель «Стандартный»)"
+                                    class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                />
+                                <input
+                                    id="newPhotoSubtitle"
+                                    type="text"
+                                    maxlength="90"
+                                    placeholder="Короткая подпись (необязательно)"
+                                    class="px-3.5 py-2.5 rounded-xl border border-cream-200 bg-white text-sm text-charcoal-900 focus:outline-none focus:ring-2 focus:ring-forest-700"
+                                />
+                            </div>
+
+                            <div class="flex flex-wrap items-center gap-3">
+                                <label class="cursor-pointer inline-flex items-center justify-center min-h-[42px] gap-2 px-4 py-2.5 rounded-xl bg-forest-700 hover:bg-forest-800 text-cream-50 text-xs sm:text-sm font-semibold transition-colors touch-manipulation">
+                                    <span>Выбрать и загрузить фото</span>
+                                    <input id="photoUploadInput" type="file" accept="image/*" class="hidden" />
+                                </label>
+                                <span id="photoStatusMsg" class="text-xs font-medium"></span>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <h4 class="text-xs font-semibold uppercase tracking-wider text-charcoal-700/80">
+                                Загруженные фотографии
+                            </h4>
+                            <div id="adminPhotosList" class="space-y-2">
+                                <p class="text-xs text-charcoal-700/60 bg-cream-50 border border-cream-200 rounded-2xl p-4 text-center">
+                                    Пока нет загруженных фото — на сайте показаны стильные превью.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Правила безопасности Firestore -->
+                        <div class="bg-cream-50 border border-cream-200 rounded-2xl p-4 space-y-3">
+                            <h4 class="text-xs sm:text-sm font-semibold text-charcoal-900">
+                                Правила безопасности Firestore Security Rules
+                            </h4>
+                            <pre id="securityRulesCode" class="p-3.5 rounded-xl bg-charcoal-900 text-forest-100 text-[11px] sm:text-xs font-mono overflow-x-auto leading-relaxed"></pre>
+                            <div class="flex items-center gap-3">
+                                <button type="button" id="copyRulesBtn" class="min-h-[40px] px-4 py-2 rounded-xl bg-charcoal-800 hover:bg-charcoal-900 text-white text-xs font-semibold transition-colors cursor-pointer touch-manipulation">
+                                    Скопировать правила
+                                </button>
+                                <span id="copyRulesStatus" class="text-xs font-medium text-forest-700 hidden">Скопировано!</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         СКРИПТ 1: ЛОГИКА ИНТЕРФЕЙСА И РЕЗЕРВ В ПАМЯТИ
+         ========================================== -->
+    <script>
+        (function () {
+            'use strict';
+
+            // Общий мост для синхронизации UI с Firebase и локальным резервом в памяти
+            window.BruderApp = {
+                backendReady: false,
+                ownerEmail: '',
+                localVisits: [],
+                localMessages: [],
+                localPhotos: [],
+                localCatalog: [],
+                catalogItems: [],
+                galleryPhotos: [],
+                submitInquiry: null,
+                loginOwner: null,
+                logoutOwner: null,
+                markMessageRead: null,
+                deleteMessage: null,
+                uploadPhoto: null,
+                deletePhoto: null,
+                saveCatalogItem: null,
+                deleteCatalogItem: null,
+                renderGallery: null,
+                renderVisits: null,
+                renderMessages: null,
+                renderAdminPhotos: null,
+                renderCatalog: null,
+                renderAdminCatalog: null,
+                setAuthState: null
+            };
+
+            function escapeHtml(str) {
+                return String(str || '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;');
+            }
+
+            function detectDevice() {
+                const ua = navigator.userAgent || '';
+                if (/Mobi|Android|iPhone/i.test(ua)) return 'Телефон';
+                if (/iPad|Tablet/i.test(ua)) return 'Планшет';
+                return 'Компьютер';
+            }
+
+            function formatDateTime(ts) {
+                try {
+                    const d = new Date(ts);
+                    return d.toLocaleString('ru-RU', {
+                        day: '2-digit',
+                        month: '2-digit',
+                        year: 'numeric',
+                        hour: '2-digit',
+                        minute: '2-digit'
+                    });
+                } catch (e) {
+                    return '';
+                }
+            }
+
+            // Фиксируем текущий визит в памяти сессии
+            window.BruderApp.localVisits.unshift({
+                timestamp: Date.now(),
+                device: detectDevice()
+            });
+
+            // Делегирование плавной прокрутки
+            document.addEventListener('click', function (e) {
+                const scrollEl = e.target.closest('[data-scroll-to]');
+                if (!scrollEl) return;
+                const targetId = scrollEl.getAttribute('data-scroll-to');
+                const target = document.getElementById(targetId);
+                if (target) {
+                    e.preventDefault();
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+
+            // ==========================================
+            // СХЕМА ЯРУСОВ И РАЗМЕЩЕНИЯ В ПОМЕЩЕНИИ
+            // ==========================================
+            const TIER_MODELS = {
+                medium: {
+                    label: '«Средний»',
+                    widthCm: 80,
+                    depthCm: 60,
+                    heightCm: 58,
+                    floorSqm: (0.80 * 0.60).toFixed(2)
+                },
+                standard: {
+                    label: '«Стандартный»',
+                    widthCm: 100,
+                    depthCm: 60,
+                    heightCm: 58,
+                    floorSqm: (1.00 * 0.60).toFixed(2)
+                }
+            };
+
+            const TIER_SCENARIOS = {
+                1: 'Отдельный брудер удобно поставить на стол, тумбу или пол в тёплом помещении — быстрый доступ к каждой дверце и поддону.',
+                2: 'Два яруса в стопке удваивают полезную площадь без расширения места на полу — удобно для разделения двух партий по возрасту или виду птицы.',
+                3: 'Три яруса компактно размещают до трёх выводков на одном участке пола — оптимальный баланс высоты и лёгкого доступа к верхнему ярусу.',
+                4: 'Четыре яруса дают максимум полезной площади на ограниченном пространстве — отличный вариант для мини-фермы при достаточной высоте помещения.'
+            };
+
+            const tierState = { count: 2, model: 'standard' };
+            const tierCountBtns = document.querySelectorAll('.tier-count-btn');
+            const tierModelBtns = document.querySelectorAll('.tier-model-btn');
+            const tierStackVisual = document.getElementById('tierStackVisual');
+            const tierFloorBadge = document.getElementById('tierFloorBadge');
+            const tierHeightPill = document.getElementById('tierHeightPill');
+            const tierTotalHeight = document.getElementById('tierTotalHeight');
+            const tierCeilingHint = document.getElementById('tierCeilingHint');
+            const tierUsableArea = document.getElementById('tierUsableArea');
+            const tierFloorFixed = document.getElementById('tierFloorFixed');
+            const tierScenarioText = document.getElementById('tierScenarioText');
+
+            function updateTierScheme() {
+                tierCountBtns.forEach(function (btn) {
+                    const isActive = parseInt(btn.getAttribute('data-tiers'), 10) === tierState.count;
+                    btn.className = 'tier-count-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'bg-forest-700 text-cream-50 border-forest-700 shadow-sm'
+                            : 'bg-cream-50 text-charcoal-900 border-cream-200 hover:bg-cream-100');
+                });
+
+                tierModelBtns.forEach(function (btn) {
+                    const isActive = btn.getAttribute('data-tier-model') === tierState.model;
+                    btn.className = 'tier-model-btn min-h-[42px] px-4 py-2 rounded-2xl text-xs sm:text-sm font-medium border transition-all cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'bg-forest-700 text-cream-50 border-forest-700 shadow-sm'
+                            : 'bg-cream-50 text-charcoal-900 border-cream-200 hover:bg-cream-100');
+                });
+
+                const modelInfo = TIER_MODELS[tierState.model] || TIER_MODELS.standard;
+                const totalHeightCm = tierState.count * modelInfo.heightCm;
+                const usableArea = (Number(modelInfo.floorSqm) * tierState.count).toFixed(2);
+                const widthClass = tierState.model === 'standard' ? 'w-full max-w-[260px]' : 'w-11/12 max-w-[215px]';
+
+                tierFloorBadge.textContent = 'На полу: ' + modelInfo.floorSqm + ' м²';
+                tierHeightPill.textContent = 'Высота: ' + totalHeightCm + ' см';
+                tierTotalHeight.textContent = totalHeightCm + ' см';
+                tierUsableArea.textContent = usableArea + ' м²';
+                tierFloorFixed.textContent = 'Занимает на полу: ' + modelInfo.floorSqm + ' м²';
+                tierScenarioText.textContent = TIER_SCENARIOS[tierState.count] || TIER_SCENARIOS[2];
+
+                if (totalHeightCm <= 120) {
+                    tierCeilingHint.textContent = 'Удобная высота для стола, тумбы или любого помещения';
+                } else if (totalHeightCm <= 180) {
+                    tierCeilingHint.textContent = 'Комфортно для стандартных потолков и удобного осмотра';
+                } else {
+                    tierCeilingHint.textContent = 'Рекомендуется потолок от 2.4 м для удобства верхнего яруса';
+                }
+
+                // Отрисовываем стопку сверху вниз, прижимая нижний ярус к полу (justify-end)
+                let stackHtml = '';
+                for (let i = tierState.count; i >= 1; i--) {
+                    const isTop = i === tierState.count;
+                    stackHtml +=
+                        '<div class="' + widthClass + ' rounded-xl border ' +
+                        (isTop ? 'border-forest-700/35 bg-forest-50/70' : 'border-cream-200 bg-cream-50') +
+                        ' px-3 py-2 flex items-center justify-between text-xs shadow-2xs">' +
+                            '<span class="font-semibold text-charcoal-900">Ярус ' + i + ' • ' + escapeHtml(modelInfo.label) + '</span>' +
+                            '<span class="text-charcoal-700/75">' + modelInfo.widthCm + '×' + modelInfo.depthCm + '×' + modelInfo.heightCm + ' см</span>' +
+                        '</div>';
+                }
+                stackHtml += '<div class="' + widthClass + ' h-2 rounded-full bg-wood-400/70 mt-0.5"></div>';
+                tierStackVisual.innerHTML = stackHtml;
+            }
+
+            tierCountBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    tierState.count = parseInt(btn.getAttribute('data-tiers'), 10) || 1;
+                    updateTierScheme();
+                });
+            });
+
+            tierModelBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    tierState.model = btn.getAttribute('data-tier-model') || 'standard';
+                    updateTierScheme();
+                });
+            });
+
+            updateTierScheme();
+
+            // ==========================================
+            // ПОДГОТОВКА К ПРИЁМУ ПТЕНЦОВ (ЗА 24 ЧАСА)
+            // ==========================================
+            const prepBtns = document.querySelectorAll('.prep-item-btn');
+            const prepCounterBadge = document.getElementById('prepCounterBadge');
+            const prepResetBtn = document.getElementById('prepResetBtn');
+            const prepChecked = [false, false, false, false, false];
+
+            function updatePrepChecklist() {
+                let doneCount = 0;
+                prepBtns.forEach(function (btn) {
+                    const idx = parseInt(btn.getAttribute('data-prep-idx'), 10);
+                    const isDone = Boolean(prepChecked[idx]);
+                    if (isDone) doneCount += 1;
+
+                    btn.setAttribute('aria-pressed', isDone ? 'true' : 'false');
+                    btn.className = 'prep-item-btn w-full text-left p-4 rounded-2xl border transition-all flex items-start gap-3.5 cursor-pointer touch-manipulation ' +
+                        (isDone
+                            ? 'border-forest-700/35 bg-forest-50/75'
+                            : 'border-cream-200 bg-cream-50/70 hover:bg-cream-100/70');
+
+                    const box = btn.querySelector('.prep-box');
+                    if (box) {
+                        box.className = 'prep-box w-6 h-6 rounded-lg border-2 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold transition-colors ' +
+                            (isDone
+                                ? 'border-forest-700 bg-forest-700 text-white'
+                                : 'border-cream-200 bg-white text-transparent');
+                    }
+                });
+
+                prepCounterBadge.textContent = 'Готово: ' + doneCount + ' из ' + prepBtns.length;
+            }
+
+            prepBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    const idx = parseInt(btn.getAttribute('data-prep-idx'), 10);
+                    if (!isNaN(idx) && idx >= 0 && idx < prepChecked.length) {
+                        prepChecked[idx] = !prepChecked[idx];
+                        updatePrepChecklist();
+                    }
+                });
+            });
+
+            prepResetBtn.addEventListener('click', function () {
+                for (let i = 0; i < prepChecked.length; i++) prepChecked[i] = false;
+                updatePrepChecklist();
+            });
+
+            updatePrepChecklist();
+
+            // ==========================================
+            // КАТАЛОГ ТОВАРОВ И МОДЕЛЕЙ (products)
+            // ==========================================
+            const DEFAULT_CATALOG_ITEMS = [
+                {
+                    id: 'model-medium',
+                    name: 'Брудер «Средний»',
+                    price: 'По запросу',
+                    dimensions: '80 × 60 × 58 см',
+                    status: 'В наличии',
+                    description: 'Компактный размер для небольших выводков цыплят, утят, гусят и перепелов. Автообогрев, терморегулятор и выдвижной поддон.'
+                },
+                {
+                    id: 'model-standard',
+                    name: 'Брудер «Стандартный»',
+                    price: 'По запросу',
+                    dimensions: '100 × 60 × 58 см',
+                    status: 'В наличии',
+                    description: 'Увеличенная ширина для комфортного роста крупных партий птицы (в первые дни до 60 бройлеров). Подходит для установки в 2–4 яруса.'
+                }
+            ];
+
+            const publicCatalogGrid = document.getElementById('publicCatalogGrid');
+            const adminCatalogList = document.getElementById('adminCatalogList');
+            const catalogItemForm = document.getElementById('catalogItemForm');
+            const catalogFormTitle = document.getElementById('catalogFormTitle');
+            const cancelCatalogEditBtn = document.getElementById('cancelCatalogEditBtn');
+            const saveCatalogItemBtn = document.getElementById('saveCatalogItemBtn');
+            const catalogAdminStatus = document.getElementById('catalogAdminStatus');
+            const catItemName = document.getElementById('catItemName');
+            const catItemPrice = document.getElementById('catItemPrice');
+            const catItemDims = document.getElementById('catItemDims');
+            const catItemStatus = document.getElementById('catItemStatus');
+            const catItemDesc = document.getElementById('catItemDesc');
+            let editingCatalogId = null;
+
+            function selectModelForInquiry(itemName) {
+                const msgField = document.getElementById('visitorMessage');
+                const contactSection = document.getElementById('contact');
+                if (msgField) {
+                    const prefix = 'Интересует модель: ' + itemName + '. ';
+                    if (!msgField.value.includes(itemName)) {
+                        msgField.value = prefix + msgField.value;
+                    }
+                    msgField.focus();
+                }
+                if (contactSection) {
+                    contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+
+            function renderCatalog(items) {
+                const list = (Array.isArray(items) && items.length > 0) ? items : DEFAULT_CATALOG_ITEMS;
+                window.BruderApp.catalogItems = list;
+                publicCatalogGrid.innerHTML = '';
+
+                list.forEach(function (item) {
+                    const statusText = item.status || 'В наличии';
+                    const isAvailable = statusText !== 'Нет в наличии';
+                    const badgeClass = isAvailable
+                        ? 'bg-forest-50 text-forest-800 border-forest-100'
+                        : 'bg-cream-100 text-charcoal-700 border-cream-200';
+
+                    const card = document.createElement('article');
+                    card.className = 'bg-white rounded-3xl border border-cream-200 p-6 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between';
+                    card.innerHTML =
+                        '<div class="space-y-3">' +
+                            '<div class="flex items-center justify-between gap-2">' +
+                                '<span class="px-3 py-1 rounded-full border text-xs font-semibold ' + badgeClass + '">' + escapeHtml(statusText) + '</span>' +
+                                (item.dimensions ? '<span class="text-xs font-medium text-charcoal-700/75">' + escapeHtml(item.dimensions) + '</span>' : '') +
+                            '</div>' +
+                            '<h3 class="text-lg sm:text-xl font-bold text-charcoal-900">' + escapeHtml(item.name || 'Модель брудера') + '</h3>' +
+                            '<div class="text-xl font-bold text-forest-700">' + escapeHtml(item.price || 'Уточняйте') + '</div>' +
+                            (item.description ? '<p class="text-sm text-charcoal-700 leading-relaxed">' + escapeHtml(item.description) + '</p>' : '') +
+                        '</div>' +
+                        '<div class="mt-5 pt-4 border-t border-cream-100">' +
+                            '<button type="button" class="select-model-btn w-full min-h-[42px] px-4 py-2.5 rounded-2xl bg-forest-700 hover:bg-forest-800 active:scale-[0.99] text-cream-50 text-sm font-semibold transition-all cursor-pointer touch-manipulation">' +
+                                'Выбрать модель' +
+                            '</button>' +
+                        '</div>';
+
+                    card.querySelector('.select-model-btn').addEventListener('click', function () {
+                        selectModelForInquiry(item.name || 'Брудер');
+                    });
+                    publicCatalogGrid.appendChild(card);
+                });
+            }
+            window.BruderApp.renderCatalog = renderCatalog;
+            renderCatalog([]);
+
+            function resetCatalogForm() {
+                editingCatalogId = null;
+                catalogItemForm.reset();
+                catItemStatus.value = 'В наличии';
+                catalogFormTitle.textContent = 'Добавить позицию в каталог';
+                saveCatalogItemBtn.textContent = 'Сохранить в каталог';
+                cancelCatalogEditBtn.classList.add('hidden');
+            }
+
+            cancelCatalogEditBtn.addEventListener('click', resetCatalogForm);
+
+            function renderAdminCatalog(items) {
+                const list = Array.isArray(items) ? items : [];
+                if (list.length === 0) {
+                    adminCatalogList.innerHTML = '<p class="text-xs text-charcoal-700/60 bg-cream-50 border border-cream-200 rounded-2xl p-4 text-center">В базе пока нет добавленных позиций — на сайте показаны базовые модели.</p>';
+                    return;
+                }
+
+                adminCatalogList.innerHTML = '';
+                list.forEach(function (item) {
+                    const row = document.createElement('div');
+                    row.className = 'p-3.5 rounded-2xl bg-white border border-cream-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3';
+                    row.innerHTML =
+                        '<div class="min-w-0 space-y-0.5">' +
+                            '<div class="flex flex-wrap items-center gap-2">' +
+                                '<span class="font-bold text-sm text-charcoal-900">' + escapeHtml(item.name) + '</span>' +
+                                '<span class="text-xs font-semibold text-forest-700">' + escapeHtml(item.price) + '</span>' +
+                                '<span class="px-2 py-0.5 rounded-full bg-cream-100 text-charcoal-700 text-[11px] font-medium">' + escapeHtml(item.status || 'В наличии') + '</span>' +
+                            '</div>' +
+                            (item.dimensions ? '<div class="text-xs text-charcoal-700/75">' + escapeHtml(item.dimensions) + '</div>' : '') +
+                            (item.description ? '<p class="text-xs text-charcoal-700 line-clamp-2">' + escapeHtml(item.description) + '</p>' : '') +
+                        '</div>' +
+                        '<div class="flex items-center gap-2 shrink-0">' +
+                            '<button type="button" class="cat-edit-btn min-h-[36px] px-3 py-1.5 rounded-xl bg-cream-50 hover:bg-cream-100 text-charcoal-900 border border-cream-200 text-xs font-semibold transition-colors cursor-pointer touch-manipulation">Изменить</button>' +
+                            '<button type="button" class="cat-del-btn min-h-[36px] px-3 py-1.5 rounded-xl bg-cream-50 hover:bg-red-50 text-red-600 border border-cream-200 hover:border-red-200 text-xs font-semibold transition-colors cursor-pointer touch-manipulation">Удалить</button>' +
+                        '</div>';
+
+                    row.querySelector('.cat-edit-btn').addEventListener('click', function () {
+                        editingCatalogId = item.id;
+                        catItemName.value = item.name || '';
+                        catItemPrice.value = item.price || '';
+                        catItemDims.value = item.dimensions || '';
+                        catItemStatus.value = item.status || 'В наличии';
+                        catItemDesc.value = item.description || '';
+                        catalogFormTitle.textContent = 'Редактирование позиции';
+                        saveCatalogItemBtn.textContent = 'Обновить позицию';
+                        cancelCatalogEditBtn.classList.remove('hidden');
+                    });
+
+                    row.querySelector('.cat-del-btn').addEventListener('click', async function () {
+                        if (typeof window.BruderApp.deleteCatalogItem === 'function' && window.BruderApp.backendReady && !memorySessionAuthenticated) {
+                            await window.BruderApp.deleteCatalogItem(item.id);
+                        } else {
+                            window.BruderApp.localCatalog = window.BruderApp.localCatalog.filter(function (c) { return c.id !== item.id; });
+                            renderAdminCatalog(window.BruderApp.localCatalog);
+                            renderCatalog(window.BruderApp.localCatalog);
+                        }
+                        if (editingCatalogId === item.id) resetCatalogForm();
+                    });
+
+                    adminCatalogList.appendChild(row);
+                });
+            }
+            window.BruderApp.renderAdminCatalog = renderAdminCatalog;
+
+            catalogItemForm.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                const name = catItemName.value.trim();
+                const price = catItemPrice.value.trim();
+                if (!name || !price) return;
+
+                const payload = {
+                    id: editingCatalogId || ('cat-' + Date.now()),
+                    name: name,
+                    price: price,
+                    dimensions: catItemDims.value.trim(),
+                    status: catItemStatus.value,
+                    description: catItemDesc.value.trim(),
+                    createdAt: Date.now()
+                };
+
+                saveCatalogItemBtn.disabled = true;
+                try {
+                    if (typeof window.BruderApp.saveCatalogItem === 'function' && window.BruderApp.backendReady && !memorySessionAuthenticated) {
+                        await window.BruderApp.saveCatalogItem(payload, editingCatalogId);
+                    } else {
+                        if (editingCatalogId) {
+                            window.BruderApp.localCatalog = window.BruderApp.localCatalog.map(function (c) {
+                                return c.id === editingCatalogId ? payload : c;
+                            });
+                        } else {
+                            window.BruderApp.localCatalog.push(payload);
+                        }
+                        renderAdminCatalog(window.BruderApp.localCatalog);
+                        renderCatalog(window.BruderApp.localCatalog);
+                    }
+                    resetCatalogForm();
+                    catalogAdminStatus.textContent = 'Сохранено!';
+                    setTimeout(function () { catalogAdminStatus.textContent = ''; }, 2000);
+                } catch (err) {
+                    catalogAdminStatus.textContent = 'Ошибка сохранения';
+                } finally {
+                    saveCatalogItemBtn.disabled = false;
+                }
+            });
+
+            // ==========================================
+            // КАЛЬКУЛЯТОР ВМЕСТИМОСТИ
+            // ==========================================
+            const CAPACITY_DATA = {
+                chicks: {
+                    label: 'цыплят',
+                    ages: {
+                        '0-7d':   { medium: 60, standard: 80 },
+                        '8-14d':  { medium: 42, standard: 56 },
+                        '15-21d': { medium: 30, standard: 40 }
+                    }
+                },
+                broilers: {
+                    label: 'бройлеров',
+                    ages: {
+                        '0-7d':   { medium: 45, standard: 60 },
+                        '8-14d':  { medium: 32, standard: 42 },
+                        '15-21d': { medium: 22, standard: 30 }
+                    }
+                },
+                waterfowl: {
+                    label: 'утят / гусят',
+                    ages: {
+                        '0-7d':   { medium: 32, standard: 42 },
+                        '8-14d':  { medium: 20, standard: 28 },
+                        '15-21d': { medium: 14, standard: 18 }
+                    }
+                },
+                quail: {
+                    label: 'перепелов',
+                    ages: {
+                        '0-7d':   { medium: 115, standard: 150 },
+                        '8-14d':  { medium: 80,  standard: 110 },
+                        '15-21d': { medium: 55,  standard: 75 }
+                    }
+                }
+            };
+
+            const AGE_LABELS = {
+                '0-7d': '0–7 дней',
+                '8-14d': '8–14 дней',
+                '15-21d': '15–21 день'
+            };
+
+            const calcState = { bird: 'broilers', age: '0-7d', qty: 60 };
+            const calcBirdBtns = document.querySelectorAll('.calc-bird-btn');
+            const calcAgeBtns = document.querySelectorAll('.calc-age-btn');
+            const calcQtyRange = document.getElementById('calcQtyRange');
+            const calcQtyNumber = document.getElementById('calcQtyNumber');
+            const calcQtyMinus = document.getElementById('calcQtyMinus');
+            const calcQtyPlus = document.getElementById('calcQtyPlus');
+            const calcResultTitle = document.getElementById('calcResultTitle');
+            const calcResultDesc = document.getElementById('calcResultDesc');
+            const calcCapMedium = document.getElementById('calcCapMedium');
+            const calcCapStandard = document.getElementById('calcCapStandard');
+
+            function updateCalculator() {
+                calcBirdBtns.forEach(function (btn) {
+                    const isActive = btn.getAttribute('data-bird') === calcState.bird;
+                    btn.className = 'calc-bird-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'bg-forest-700 text-cream-50 border-forest-700 shadow-sm'
+                            : 'bg-cream-50 text-charcoal-900 border-cream-200 hover:bg-cream-100');
+                });
+
+                calcAgeBtns.forEach(function (btn) {
+                    const isActive = btn.getAttribute('data-age') === calcState.age;
+                    btn.className = 'calc-age-btn min-h-[44px] px-3 py-2.5 rounded-2xl text-xs sm:text-sm font-medium border transition-all text-center cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'bg-forest-700 text-cream-50 border-forest-700 shadow-sm'
+                            : 'bg-cream-50 text-charcoal-900 border-cream-200 hover:bg-cream-100');
+                });
+
+                calcQtyRange.value = String(calcState.qty);
+                calcQtyNumber.value = String(calcState.qty);
+
+                const birdInfo = CAPACITY_DATA[calcState.bird] || CAPACITY_DATA.broilers;
+                const limits = birdInfo.ages[calcState.age] || birdInfo.ages['0-7d'];
+                const ageText = AGE_LABELS[calcState.age] || '0–7 дней';
+
+                calcCapMedium.textContent = 'до ' + limits.medium + ' гол.';
+                calcCapStandard.textContent = 'до ' + limits.standard + ' гол.';
+
+                if (calcState.qty <= limits.medium) {
+                    calcResultTitle.textContent = '1 брудер «Средний» (80 × 60 × 58 см)';
+                    calcResultDesc.textContent = 'Для ' + calcState.qty + ' ' + birdInfo.label + ' (возраст ' + ageText + ') отлично подойдёт модель «Средний». Если планируете держать выводок дольше, можно взять «Стандартный» с запасом.';
+                } else if (calcState.qty <= limits.standard) {
+                    calcResultTitle.textContent = '1 брудер «Стандартный» (100 × 60 × 58 см)';
+                    calcResultDesc.textContent = 'Для ' + calcState.qty + ' ' + birdInfo.label + ' (возраст ' + ageText + ') одного брудера «Стандартный» достаточно для свободного и комфортного размещения.';
+                } else {
+                    const needed = Math.ceil(calcState.qty / limits.standard);
+                    const mod10 = needed % 10;
+                    const mod100 = needed % 100;
+                    const word = (mod10 >= 2 && mod10 <= 4 && !(mod100 >= 12 && mod100 <= 14)) ? 'брудера' : 'брудеров';
+                    calcResultTitle.textContent = needed + ' ' + word + ' «Стандартный» (100 × 60 × 58 см)';
+                    calcResultDesc.textContent = 'Для ' + calcState.qty + ' ' + birdInfo.label + ' (возраст ' + ageText + ') лучше разделить птицу на ' + needed + ' ' + word + '. Их удобно поставить друг на друга в ярусы, чтобы сэкономить место.';
+                }
+            }
+
+            function setCalcQty(newQty) {
+                calcState.qty = Math.max(10, Math.min(250, parseInt(newQty, 10) || 10));
+                updateCalculator();
+            }
+
+            calcBirdBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () { calcState.bird = btn.getAttribute('data-bird'); updateCalculator(); });
+            });
+            calcAgeBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () { calcState.age = btn.getAttribute('data-age'); updateCalculator(); });
+            });
+            calcQtyRange.addEventListener('input', function () { setCalcQty(calcQtyRange.value); });
+            calcQtyNumber.addEventListener('change', function () { setCalcQty(calcQtyNumber.value); });
+            calcQtyNumber.addEventListener('input', function () {
+                const val = parseInt(calcQtyNumber.value, 10);
+                if (!isNaN(val) && val >= 10 && val <= 250) { calcState.qty = val; calcQtyRange.value = String(val); updateCalculator(); }
+            });
+            calcQtyMinus.addEventListener('click', function () { setCalcQty(calcState.qty - (calcState.qty > 20 ? 5 : 1)); });
+            calcQtyPlus.addEventListener('click', function () { setCalcQty(calcState.qty + (calcState.qty >= 20 ? 5 : 1)); });
+            updateCalculator();
+
+            // ==========================================
+            // ПАМЯТКА ПО ТЕМПЕРАТУРЕ
+            // ==========================================
+            const TEMP_DATA = {
+                chicks: {
+                    w1: '32–34 °C', w2: '28–30 °C', w3: '24–26 °C', w4: '20–22 °C',
+                    tip: 'Если цыплята равномерно рассредоточены по брудеру, активно едят и пьют — температура подобрана идеально. Если сбиваются в кучу, прибавьте 1–2 °C.'
+                },
+                broilers: {
+                    w1: '32–33 °C', w2: '28–30 °C', w3: '24–26 °C', w4: '20–22 °C',
+                    tip: 'Бройлеры быстро набирают массу и выделяют больше собственного тепла — со 2-й недели следите, чтобы им не было жарко, и обеспечивайте свежий воздух.'
+                },
+                waterfowl: {
+                    w1: '28–30 °C', w2: '24–26 °C', w3: '20–22 °C', w4: '18–20 °C',
+                    tip: 'Утята и гусята менее требовательны к высокой температуре, чем цыплята, но очень любят сухой пол и постоянный доступ к чистой воде.'
+                },
+                quail: {
+                    w1: '35–37 °C', w2: '30–32 °C', w3: '25–27 °C', w4: '21–23 °C',
+                    tip: 'Перепелятам в первые дни особенно важно стабильное тепло без сквозняков — цифровой терморегулятор надёжно удерживает заданный режим.'
+                }
+            };
+
+            let currentTempBird = 'chicks';
+            const tempTabBtns = document.querySelectorAll('.temp-tab-btn');
+            const tempW1 = document.getElementById('tempW1');
+            const tempW2 = document.getElementById('tempW2');
+            const tempW3 = document.getElementById('tempW3');
+            const tempW4 = document.getElementById('tempW4');
+            const tempTip = document.getElementById('tempTip');
+
+            function updateTemperatureGuide() {
+                tempTabBtns.forEach(function (btn) {
+                    const isActive = btn.getAttribute('data-temp-bird') === currentTempBird;
+                    btn.className = 'temp-tab-btn min-h-[44px] px-4 py-2.5 rounded-2xl text-sm font-medium border transition-all cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'bg-forest-700 text-cream-50 border-forest-700 shadow-sm'
+                            : 'bg-white text-charcoal-900 border-cream-200 hover:bg-cream-100');
+                });
+                const info = TEMP_DATA[currentTempBird] || TEMP_DATA.chicks;
+                tempW1.textContent = info.w1;
+                tempW2.textContent = info.w2;
+                tempW3.textContent = info.w3;
+                tempW4.textContent = info.w4;
+                tempTip.textContent = info.tip;
+            }
+
+            tempTabBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () { currentTempBird = btn.getAttribute('data-temp-bird'); updateTemperatureGuide(); });
+            });
+            updateTemperatureGuide();
+
+            // ==========================================
+            // FAQ АККОРДЕОН
+            // ==========================================
+            document.querySelectorAll('.faq-item').forEach(function (item) {
+                const trigger = item.querySelector('.faq-trigger');
+                const content = item.querySelector('.faq-content');
+                const icon = item.querySelector('.faq-icon');
+                if (!trigger || !content) return;
+                trigger.addEventListener('click', function () {
+                    const isOpen = trigger.getAttribute('aria-expanded') === 'true';
+                    trigger.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+                    content.classList.toggle('hidden', isOpen);
+                    if (icon) icon.classList.toggle('rotate-180', !isOpen);
+                });
+            });
+
+            // ==========================================
+            // ФОТОГАЛЕРЕЯ И LIGHTBOX
+            // ==========================================
+            const DEFAULT_PREVIEWS = [
+                {
+                    id: 'default-1',
+                    title: 'Модель «Средний»',
+                    subtitle: '80 × 60 × 58 см • Компактное решение',
+                    svg: '<svg viewBox="0 0 320 220" class="w-full h-full"><rect width="320" height="220" fill="#F3EFE8"/><rect x="55" y="34" width="210" height="130" rx="10" fill="#FFFFFF" stroke="#D7D0C3" stroke-width="2.5"/><rect x="66" y="60" width="188" height="62" rx="6" fill="#D6E8DC"/><line x1="160" y1="60" x2="160" y2="122" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 2"/><rect x="218" y="40" width="34" height="13" rx="3" fill="#1F2937"/><text x="235" y="49.5" text-anchor="middle" fill="#4ADE80" font-size="8" font-family="monospace">31.5°</text><circle cx="110" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="160" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="210" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><rect x="125" y="152" width="70" height="5" rx="2.5" fill="#CBD5E1"/><path d="M80 164 L74 198 L83 198 L89 164 Z" fill="#C49A6C"/><path d="M240 164 L246 198 L237 198 L231 164 Z" fill="#C49A6C"/></svg>'
+                },
+                {
+                    id: 'default-2',
+                    title: 'Модель «Стандартный»',
+                    subtitle: '100 × 60 × 58 см • Повышенная вместимость',
+                    svg: '<svg viewBox="0 0 320 220" class="w-full h-full"><rect width="320" height="220" fill="#F3EFE8"/><rect x="30" y="34" width="260" height="130" rx="10" fill="#FFFFFF" stroke="#D7D0C3" stroke-width="2.5"/><rect x="42" y="60" width="236" height="62" rx="6" fill="#D6E8DC"/><line x1="160" y1="60" x2="160" y2="122" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="3 2"/><rect x="242" y="40" width="34" height="13" rx="3" fill="#1F2937"/><text x="259" y="49.5" text-anchor="middle" fill="#4ADE80" font-size="8" font-family="monospace">32.0°</text><circle cx="72" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="116" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="160" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="204" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><circle cx="248" cy="138" r="5" fill="#FAF8F5" stroke="#B8B0A2" stroke-width="1.5"/><rect x="115" y="152" width="90" height="5" rx="2.5" fill="#CBD5E1"/><path d="M55 164 L49 198 L58 198 L64 164 Z" fill="#C49A6C"/><path d="M265 164 L271 198 L262 198 L256 164 Z" fill="#C49A6C"/></svg>'
+                },
+                {
+                    id: 'default-3',
+                    title: 'Многоярусная установка',
+                    subtitle: '2–4 яруса друг на друга для экономии места',
+                    svg: '<svg viewBox="0 0 320 220" class="w-full h-full"><rect width="320" height="220" fill="#F3EFE8"/><g stroke="#D7D0C3" stroke-width="2"><rect x="65" y="18" width="190" height="56" rx="6" fill="#FFFFFF"/><rect x="73" y="30" width="174" height="26" rx="4" fill="#D6E8DC"/><rect x="65" y="80" width="190" height="56" rx="6" fill="#FFFFFF"/><rect x="73" y="92" width="174" height="26" rx="4" fill="#D6E8DC"/><rect x="65" y="142" width="190" height="56" rx="6" fill="#FFFFFF"/><rect x="73" y="154" width="174" height="26" rx="4" fill="#D6E8DC"/></g><rect x="224" y="22" width="24" height="6" rx="2" fill="#1F2937"/><rect x="224" y="84" width="24" height="6" rx="2" fill="#1F2937"/><rect x="224" y="146" width="24" height="6" rx="2" fill="#1F2937"/></svg>'
+                }
+            ];
+
+            const galleryGrid = document.getElementById('galleryGrid');
+            const lightboxModal = document.getElementById('lightboxModal');
+            const lightboxTitle = document.getElementById('lightboxTitle');
+            const lightboxSubtitle = document.getElementById('lightboxSubtitle');
+            const lightboxBody = document.getElementById('lightboxBody');
+            const closeLightboxBtn = document.getElementById('closeLightboxBtn');
+
+            function openLightbox(item) {
+                lightboxTitle.textContent = item.title || 'Фотография брудера';
+                lightboxSubtitle.textContent = item.subtitle || '';
+                if (item.dataUrl) {
+                    lightboxBody.innerHTML = '<img src="' + item.dataUrl + '" alt="' + escapeHtml(item.title) + '" class="max-h-[68vh] w-auto max-w-full rounded-2xl shadow-sm object-contain" />';
+                } else {
+                    lightboxBody.innerHTML = '<div class="w-full max-w-xl aspect-[16/11] rounded-2xl overflow-hidden shadow-sm bg-cream-50">' + item.svg + '</div>';
+                }
+                lightboxModal.classList.remove('hidden');
+                lightboxModal.classList.add('flex');
+                document.body.classList.add('overflow-hidden');
+            }
+
+            function closeLightbox() {
+                lightboxModal.classList.add('hidden');
+                lightboxModal.classList.remove('flex');
+                document.body.classList.remove('overflow-hidden');
+            }
+
+            closeLightboxBtn.addEventListener('click', closeLightbox);
+            lightboxModal.addEventListener('click', function (e) { if (e.target === lightboxModal) closeLightbox(); });
+
+            function renderGallery(photos) {
+                const items = (Array.isArray(photos) && photos.length > 0) ? photos : DEFAULT_PREVIEWS;
+                galleryGrid.innerHTML = '';
+                items.forEach(function (item) {
+                    const card = document.createElement('button');
+                    card.type = 'button';
+                    card.className = 'group text-left bg-white rounded-3xl border border-cream-200 overflow-hidden shadow-sm hover:shadow-md transition-all focus:outline-none focus:ring-2 focus:ring-forest-700 cursor-pointer touch-manipulation';
+                    const mediaHtml = item.dataUrl
+                        ? '<img src="' + item.dataUrl + '" alt="' + escapeHtml(item.title) + '" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300" />'
+                        : '<div class="w-full h-full group-hover:scale-[1.02] transition-transform duration-300">' + item.svg + '</div>';
+                    card.innerHTML =
+                        '<div class="aspect-[4/3] bg-cream-100 overflow-hidden relative">' +
+                            mediaHtml +
+                            '<span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-xl bg-charcoal-900/70 text-white text-xs font-medium backdrop-blur-sm">Увеличить</span>' +
+                        '</div>' +
+                        '<div class="p-5">' +
+                            '<h3 class="font-bold text-charcoal-900 text-base">' + escapeHtml(item.title || 'Брудер') + '</h3>' +
+                            '<p class="mt-1 text-xs sm:text-sm text-charcoal-700">' + escapeHtml(item.subtitle || 'Нажмите для просмотра') + '</p>' +
+                        '</div>';
+                    card.addEventListener('click', function () { openLightbox(item); });
+                    galleryGrid.appendChild(card);
+                });
+            }
+
+            window.BruderApp.renderGallery = renderGallery;
+            renderGallery([]);
+
+            // ==========================================
+            // ФОРМА ОБРАТНОЙ СВЯЗИ
+            // ==========================================
+            const contactForm = document.getElementById('contactForm');
+            const contactSuccess = document.getElementById('contactSuccess');
+            const contactError = document.getElementById('contactError');
+            const contactSubmitBtn = document.getElementById('contactSubmitBtn');
+            const sendAnotherBtn = document.getElementById('sendAnotherBtn');
+
+            contactForm.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                contactError.classList.add('hidden');
+
+                const name = document.getElementById('visitorName').value.trim();
+                const contact = document.getElementById('visitorContact').value.trim();
+                const message = document.getElementById('visitorMessage').value.trim();
+
+                if (!name || !contact || !message) {
+                    contactError.textContent = 'Пожалуйста, заполните все обязательные поля.';
+                    contactError.classList.remove('hidden');
+                    return;
+                }
+
+                contactSubmitBtn.disabled = true;
+                contactSubmitBtn.textContent = 'Отправка...';
+
+                const payload = {
+                    id: 'local-' + Date.now(),
+                    name: name,
+                    contact: contact,
+                    message: message,
+                    read: false,
+                    createdAt: Date.now()
+                };
+
+                try {
+                    if (typeof window.BruderApp.submitInquiry === 'function') {
+                        await window.BruderApp.submitInquiry(payload);
+                    } else {
+                        window.BruderApp.localMessages.unshift(payload);
+                    }
+                    contactForm.reset();
+                    contactForm.classList.add('hidden');
+                    contactSuccess.classList.remove('hidden');
+                } catch (err) {
+                    window.BruderApp.localMessages.unshift(payload);
+                    contactForm.reset();
+                    contactForm.classList.add('hidden');
+                    contactSuccess.classList.remove('hidden');
+                } finally {
+                    contactSubmitBtn.disabled = false;
+                    contactSubmitBtn.textContent = 'Отправить';
+                }
+            });
+
+            sendAnotherBtn.addEventListener('click', function () {
+                contactSuccess.classList.add('hidden');
+                contactForm.classList.remove('hidden');
+            });
+
+            // ==========================================
+            // СКРЫТАЯ ПАНЕЛЬ ВЛАДЕЛЬЦА
+            // ==========================================
+            const secretFooterTrigger = document.getElementById('secretFooterTrigger');
+            const ownerModal = document.getElementById('ownerModal');
+            const closeOwnerModal = document.getElementById('closeOwnerModal');
+            const ownerLogoutBtn = document.getElementById('ownerLogoutBtn');
+            const ownerEmailSubtitle = document.getElementById('ownerEmailSubtitle');
+
+            const authView = document.getElementById('authView');
+            const adminView = document.getElementById('adminView');
+            const ownerAuthForm = document.getElementById('ownerAuthForm');
+            const ownerEmailInput = document.getElementById('ownerEmailInput');
+            const ownerPasswordInput = document.getElementById('ownerPasswordInput');
+            const ownerAuthSubmitBtn = document.getElementById('ownerAuthSubmitBtn');
+            const authErrorMsg = document.getElementById('authErrorMsg');
+
+            const adminTabBtns = document.querySelectorAll('.admin-tab-btn');
+            const adminTabViews = document.getElementById('adminTabViews');
+            const adminTabMessages = document.getElementById('adminTabMessages');
+            const adminTabCatalog = document.getElementById('adminTabCatalog');
+            const adminTabPhotos = document.getElementById('adminTabPhotos');
+            const unreadBadge = document.getElementById('unreadBadge');
+
+            const statTotalViews = document.getElementById('statTotalViews');
+            const statTodayViews = document.getElementById('statTodayViews');
+            const statRecentList = document.getElementById('statRecentList');
+            const messagesList = document.getElementById('messagesList');
+            const messagesTotalLabel = document.getElementById('messagesTotalLabel');
+
+            const newPhotoTitle = document.getElementById('newPhotoTitle');
+            const newPhotoSubtitle = document.getElementById('newPhotoSubtitle');
+            const photoUploadInput = document.getElementById('photoUploadInput');
+            const photoStatusMsg = document.getElementById('photoStatusMsg');
+            const adminPhotosList = document.getElementById('adminPhotosList');
+
+            const securityRulesCode = document.getElementById('securityRulesCode');
+            const copyRulesBtn = document.getElementById('copyRulesBtn');
+            const copyRulesStatus = document.getElementById('copyRulesStatus');
+
+            let memorySessionAuthenticated = false;
+
+            function updateSecurityRulesSnippet(email) {
+                const ownerMail = email || 'ВАШ_EMAIL_ВЛАДЕЛЬЦА';
+                securityRulesCode.textContent =
+`rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null && request.auth.token.email == '${ownerMail}';
+    }
+    match /orders/{orderId} {
+      allow create: if true;
+      allow read, update, delete: if isAdmin();
+    }
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /stats/{docId} {
+      allow read, write: if true;
+    }
+  }
+}`;
+            }
+
+            updateSecurityRulesSnippet('');
+
+            copyRulesBtn.addEventListener('click', function () {
+                const textarea = document.createElement('textarea');
+                textarea.value = securityRulesCode.textContent || '';
+                textarea.style.position = 'fixed';
+                textarea.style.opacity = '0';
+                document.body.appendChild(textarea);
+                textarea.select();
+                try {
+                    document.execCommand('copy');
+                    copyRulesStatus.classList.remove('hidden');
+                    setTimeout(function () { copyRulesStatus.classList.add('hidden'); }, 2200);
+                } catch (e) {
+                    // Ошибка копирования не прерывает работу
+                } finally {
+                    document.body.removeChild(textarea);
+                }
+            });
+
+            function openOwnerPanel() {
+                ownerModal.classList.remove('hidden');
+                ownerModal.classList.add('flex');
+                document.body.classList.add('overflow-hidden');
+                authErrorMsg.classList.add('hidden');
+            }
+
+            function closeOwnerPanel() {
+                ownerModal.classList.add('hidden');
+                ownerModal.classList.remove('flex');
+                document.body.classList.remove('overflow-hidden');
+            }
+
+            // Открытие по 5 нажатиям на копирайт в футере
+            let tapCount = 0;
+            let tapTimer = null;
+            secretFooterTrigger.addEventListener('click', function () {
+                tapCount += 1;
+                if (tapTimer) clearTimeout(tapTimer);
+                if (tapCount >= 5) {
+                    tapCount = 0;
+                    openOwnerPanel();
+                } else {
+                    tapTimer = setTimeout(function () { tapCount = 0; }, 2500);
+                }
+            });
+
+            // Открытие по Ctrl+Shift+A и закрытие по Escape
+            document.addEventListener('keydown', function (e) {
+                if (e.ctrlKey && e.shiftKey && (e.key === 'A' || e.key === 'a' || e.code === 'KeyA')) {
+                    e.preventDefault();
+                    openOwnerPanel();
+                }
+                if (e.key === 'Escape') {
+                    closeLightbox();
+                    closeOwnerPanel();
+                }
+            });
+
+            closeOwnerModal.addEventListener('click', closeOwnerPanel);
+            ownerModal.addEventListener('click', function (e) { if (e.target === ownerModal) closeOwnerPanel(); });
+
+            function switchAdminTab(tab) {
+                adminTabBtns.forEach(function (btn) {
+                    const isActive = btn.getAttribute('data-admin-tab') === tab;
+                    btn.className = 'admin-tab-btn min-h-[42px] px-4 py-2.5 text-xs sm:text-sm font-semibold rounded-t-xl border-b-2 transition-colors whitespace-nowrap flex items-center gap-1.5 cursor-pointer touch-manipulation ' +
+                        (isActive
+                            ? 'border-forest-700 text-forest-800 bg-white'
+                            : 'border-transparent text-charcoal-700 hover:text-charcoal-900');
+                });
+                adminTabViews.classList.toggle('hidden', tab !== 'views');
+                adminTabMessages.classList.toggle('hidden', tab !== 'messages');
+                adminTabCatalog.classList.toggle('hidden', tab !== 'catalog');
+                adminTabPhotos.classList.toggle('hidden', tab !== 'photos');
+            }
+
+            adminTabBtns.forEach(function (btn) {
+                btn.addEventListener('click', function () { switchAdminTab(btn.getAttribute('data-admin-tab')); });
+            });
+            switchAdminTab('views');
+
+            function syncMemoryFallbackAdminData() {
+                renderVisits(window.BruderApp.localVisits);
+                renderMessages(window.BruderApp.localMessages);
+                renderAdminCatalog(window.BruderApp.localCatalog);
+                renderCatalog(window.BruderApp.localCatalog);
+                renderAdminPhotos(window.BruderApp.localPhotos);
+                renderGallery(window.BruderApp.localPhotos);
+            }
+
+            function setAuthState(email) {
+                window.BruderApp.ownerEmail = email || '';
+                updateSecurityRulesSnippet(email);
+
+                if (email) {
+                    authView.classList.add('hidden');
+                    adminView.classList.remove('hidden');
+                    adminView.classList.add('flex');
+                    ownerLogoutBtn.classList.remove('hidden');
+                    ownerEmailSubtitle.textContent = email;
+                    ownerEmailSubtitle.classList.remove('hidden');
+                } else {
+                    adminView.classList.add('hidden');
+                    adminView.classList.remove('flex');
+                    authView.classList.remove('hidden');
+                    ownerLogoutBtn.classList.add('hidden');
+                    ownerEmailSubtitle.classList.add('hidden');
+                    statTotalViews.textContent = '0';
+                    statTodayViews.textContent = '0';
+                    statRecentList.innerHTML = '';
+                    messagesList.innerHTML = '';
+                    unreadBadge.classList.add('hidden');
+                }
+            }
+            window.BruderApp.setAuthState = setAuthState;
+
+            ownerAuthForm.addEventListener('submit', async function (e) {
+                e.preventDefault();
+                authErrorMsg.classList.add('hidden');
+
+                const email = ownerEmailInput.value.trim();
+                const password = ownerPasswordInput.value;
+
+                if (!email || !email.includes('@')) {
+                    authErrorMsg.textContent = 'Введите корректный адрес электронной почты.';
+                    authErrorMsg.classList.remove('hidden');
+                    return;
+                }
+                if (password.length < 6) {
+                    authErrorMsg.textContent = 'Пароль должен содержать минимум 6 символов.';
+                    authErrorMsg.classList.remove('hidden');
+                    return;
+                }
+
+                ownerAuthSubmitBtn.disabled = true;
+                ownerAuthSubmitBtn.textContent = 'Проверка...';
+
+                try {
+                    if (typeof window.BruderApp.loginOwner !== 'function') throw new Error('NO_BACKEND');
+                    await window.BruderApp.loginOwner(email, password);
+                    ownerPasswordInput.value = '';
+                } catch (err) {
+                    const code = err && err.code ? err.code : (err && err.message ? err.message : '');
+                    if (code === 'NO_BACKEND' || code.includes('network-request-failed')) {
+                        memorySessionAuthenticated = true;
+                        ownerPasswordInput.value = '';
+                        setAuthState(email);
+                        syncMemoryFallbackAdminData();
+                        return;
+                    }
+                    let text = 'Не удалось выполнить вход. Проверьте Email и пароль.';
+                    if (code.includes('invalid-credential') || code.includes('wrong-password') || code.includes('user-not-found')) {
+                        text = 'Неверный Email или пароль.';
+                    } else if (code.includes('invalid-email')) {
+                        text = 'Некорректный формат Email.';
+                    }
+                    authErrorMsg.textContent = text;
+                    authErrorMsg.classList.remove('hidden');
+                } finally {
+                    ownerAuthSubmitBtn.disabled = false;
+                    ownerAuthSubmitBtn.textContent = 'Войти';
+                }
+            });
+
+            ownerLogoutBtn.addEventListener('click', async function () {
+                memorySessionAuthenticated = false;
+                try {
+                    if (typeof window.BruderApp.logoutOwner === 'function') {
+                        await window.BruderApp.logoutOwner();
+                    } else {
+                        setAuthState(null);
+                    }
+                } catch (e) {
+                    setAuthState(null);
+                }
+            });
+
+            function renderVisits(visits) {
+                const list = Array.isArray(visits) ? visits.slice() : [];
+                list.sort(function (a, b) { return (b.timestamp || 0) - (a.timestamp || 0); });
+                statTotalViews.textContent = String(list.length);
+
+                const startOfToday = new Date();
+                startOfToday.setHours(0, 0, 0, 0);
+                const todayCount = list.filter(function (v) { return (v.timestamp || 0) >= startOfToday.getTime(); }).length;
+                statTodayViews.textContent = String(todayCount);
+
+                const recent = list.slice(0, 20);
+                if (recent.length === 0) {
+                    statRecentList.innerHTML = '<li class="text-charcoal-700/60 text-xs text-center py-3">Пока нет записанных визитов.</li>';
+                    return;
+                }
+                statRecentList.innerHTML = recent.map(function (v) {
+                    return '<li class="flex items-center justify-between gap-2 px-3 py-2 rounded-xl bg-white border border-cream-200/80 text-xs sm:text-sm">' +
+                        '<span class="font-medium text-charcoal-900">' + escapeHtml(formatDateTime(v.timestamp)) + '</span>' +
+                        '<span class="px-2.5 py-0.5 rounded-full bg-cream-100 text-charcoal-700 text-xs">' + escapeHtml(v.device || 'Устройство') + '</span>' +
+                    '</li>';
+                }).join('');
+            }
+            window.BruderApp.renderVisits = renderVisits;
+
+            function renderMessages(messages) {
+                const list = Array.isArray(messages) ? messages.slice() : [];
+                list.sort(function (a, b) { return (b.createdAt || 0) - (a.createdAt || 0); });
+                messagesTotalLabel.textContent = 'Всего: ' + list.length;
+
+                const unreadCount = list.filter(function (m) { return !m.read; }).length;
+                if (unreadCount > 0) {
+                    unreadBadge.textContent = String(unreadCount);
+                    unreadBadge.classList.remove('hidden');
+                } else {
+                    unreadBadge.classList.add('hidden');
+                }
+
+                if (list.length === 0) {
+                    messagesList.innerHTML = '<p class="text-sm text-charcoal-700/60 text-center py-6 bg-cream-50 rounded-2xl border border-cream-200">Пока нет входящих сообщений.</p>';
+                    return;
+                }
+
+                messagesList.innerHTML = '';
+                list.forEach(function (msg) {
+                    const card = document.createElement('div');
+                    card.className = 'rounded-2xl border p-4 space-y-2.5 ' + (msg.read ? 'bg-cream-50/60 border-cream-200' : 'bg-white border-forest-700/30 shadow-sm');
+                    card.innerHTML =
+                        '<div class="flex flex-wrap items-start justify-between gap-2">' +
+                            '<div>' +
+                                '<div class="flex items-center gap-2">' +
+                                    '<span class="font-bold text-charcoal-900 text-sm sm:text-base">' + escapeHtml(msg.name) + '</span>' +
+                                    (!msg.read ? '<span class="px-2 py-0.5 rounded-full bg-forest-700 text-white text-[10px] font-semibold">Новое</span>' : '') +
+                                '</div>' +
+                                '<div class="text-xs sm:text-sm font-medium text-forest-800 mt-0.5">' + escapeHtml(msg.contact) + '</div>' +
+                            '</div>' +
+                            '<span class="text-xs text-charcoal-700/70">' + escapeHtml(formatDateTime(msg.createdAt)) + '</span>' +
+                        '</div>' +
+                        '<p class="text-sm text-charcoal-800 leading-relaxed whitespace-pre-line">' + escapeHtml(msg.message) + '</p>' +
+                        '<div class="pt-2 flex flex-wrap items-center gap-2">' +
+                            '<button type="button" class="msg-toggle-read min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors cursor-pointer touch-manipulation ' +
+                                (msg.read ? 'bg-white border-cream-200 text-charcoal-700 hover:bg-cream-100' : 'bg-forest-50 border-forest-100 text-forest-800 hover:bg-forest-100') + '">' +
+                                (msg.read ? 'Отметить непрочитанным' : 'Прочитано') +
+                            '</button>' +
+                            '<button type="button" class="msg-delete min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-semibold bg-white border border-cream-200 text-red-600 hover:bg-red-50 hover:border-red-200 transition-colors cursor-pointer touch-manipulation">' +
+                                'Удалить' +
+                            '</button>' +
+                        '</div>';
+
+                    card.querySelector('.msg-toggle-read').addEventListener('click', function () {
+                        if (typeof window.BruderApp.markMessageRead === 'function' && window.BruderApp.backendReady && !memorySessionAuthenticated) {
+                            window.BruderApp.markMessageRead(msg.id, !msg.read);
+                        } else {
+                            msg.read = !msg.read;
+                            renderMessages(window.BruderApp.localMessages);
+                        }
+                    });
+                    card.querySelector('.msg-delete').addEventListener('click', function () {
+                        if (typeof window.BruderApp.deleteMessage === 'function' && window.BruderApp.backendReady && !memorySessionAuthenticated) {
+                            window.BruderApp.deleteMessage(msg.id);
+                        } else {
+                            window.BruderApp.localMessages = window.BruderApp.localMessages.filter(function (item) { return item.id !== msg.id; });
+                            renderMessages(window.BruderApp.localMessages);
+                        }
+                    });
+                    messagesList.appendChild(card);
+                });
+            }
+            window.BruderApp.renderMessages = renderMessages;
+
+            function renderAdminPhotos(photos) {
+                const list = Array.isArray(photos) ? photos : [];
+                window.BruderApp.galleryPhotos = list;
+
+                if (list.length === 0) {
+                    adminPhotosList.innerHTML = '<p class="text-xs text-charcoal-700/60 bg-cream-50 border border-cream-200 rounded-2xl p-4 text-center">Пока нет загруженных фото — на сайте показаны стильные превью.</p>';
+                    return;
+                }
+
+                adminPhotosList.innerHTML = '';
+                list.forEach(function (photo) {
+                    const row = document.createElement('div');
+                    row.className = 'flex items-center justify-between gap-3 p-2.5 rounded-2xl bg-white border border-cream-200';
+                    row.innerHTML =
+                        '<div class="flex items-center gap-3 min-w-0">' +
+                            '<img src="' + photo.dataUrl + '" alt="' + escapeHtml(photo.title) + '" class="w-14 h-11 rounded-xl object-cover shrink-0 bg-cream-100" />' +
+                            '<div class="min-w-0">' +
+                                '<div class="text-sm font-semibold text-charcoal-900 truncate">' + escapeHtml(photo.title || 'Без названия') + '</div>' +
+                                '<div class="text-xs text-charcoal-700 truncate">' + escapeHtml(photo.subtitle || '') + '</div>' +
+                            '</div>' +
+                        '</div>' +
+                        '<button type="button" class="photo-del-btn min-h-[36px] px-3 py-1.5 rounded-xl bg-cream-50 hover:bg-red-50 text-red-600 border border-cream-200 hover:border-red-200 text-xs font-semibold shrink-0 transition-colors cursor-pointer touch-manipulation">Удалить</button>';
+                    row.querySelector('.photo-del-btn').addEventListener('click', function () {
+                        if (typeof window.BruderApp.deletePhoto === 'function' && window.BruderApp.backendReady && !memorySessionAuthenticated) {
+                            window.BruderApp.deletePhoto(photo.id);
+                        } else {
+                            window.BruderApp.localPhotos = window.BruderApp.localPhotos.filter(function (p) { return p.id !== photo.id; });
+                            renderAdminPhotos(window.BruderApp.localPhotos);
+                            renderGallery(window.BruderApp.localPhotos);
+                        }
+                    });
+                    adminPhotosList.appendChild(row);
+                });
+            }
+            window.BruderApp.renderAdminPhotos = renderAdminPhotos;
+
+            // Сжатие изображения через canvas (максимум 960px, JPEG 0.78)
+            function compressImageFile(file) {
+                return new Promise(function (resolve, reject) {
+                    const reader = new FileReader();
+                    reader.onerror = function () { reject(new Error('Ошибка чтения файла')); };
+                    reader.onload = function (ev) {
+                        const img = new Image();
+                        img.onerror = function () { reject(new Error('Некорректное изображение')); };
+                        img.onload = function () {
+                            const maxDim = 960;
+                            let w = img.width, h = img.height;
+                            if (w > maxDim || h > maxDim) {
+                                if (w >= h) { h = Math.round((h * maxDim) / w); w = maxDim; }
+                                else { w = Math.round((w * maxDim) / h); h = maxDim; }
+                            }
+                            const canvas = document.createElement('canvas');
+                            canvas.width = w;
+                            canvas.height = h;
+                            canvas.getContext('2d').drawImage(img, 0, 0, w, h);
+                            resolve(canvas.toDataURL('image/jpeg', 0.78));
+                        };
+                        img.src = ev.target.result;
+                    };
+                    reader.readAsDataURL(file);
+                });
+            }
+
+            photoUploadInput.addEventListener('change', async function () {
+                const file = photoUploadInput.files && photoUploadInput.files[0];
+                if (!file) return;
+                if (window.BruderApp.galleryPhotos.length >= 3) {
+                    photoStatusMsg.className = 'text-xs font-medium text-red-600';
+                    photoStatusMsg.textContent = 'Можно загрузить максимум 3 фото. Удалите одно из текущих.';
+                    photoUploadInput.value = '';
+                    return;
+                }
+                photoStatusMsg.className = 'text-xs font-medium text-charcoal-700';
+                photoStatusMsg.textContent = 'Сжатие и загрузка...';
+                try {
+                    const dataUrl = await compressImageFile(file);
+                    const photoObj = {
+                        id: 'local-photo-' + Date.now(),
+                        title: newPhotoTitle.value.trim() || 'Фото брудера',
+                        subtitle: newPhotoSubtitle.value.trim() || 'Собственное производство',
+                        dataUrl: dataUrl,
+                        createdAt: Date.now()
+                    };
+                    if (typeof window.BruderApp.uploadPhoto === 'function' && !memorySessionAuthenticated) {
+                        await window.BruderApp.uploadPhoto(photoObj);
+                    } else {
+                        window.BruderApp.localPhotos.push(photoObj);
+                        renderAdminPhotos(window.BruderApp.localPhotos);
+                        renderGallery(window.BruderApp.localPhotos);
+                    }
+                    newPhotoTitle.value = '';
+                    newPhotoSubtitle.value = '';
+                    photoStatusMsg.className = 'text-xs font-medium text-forest-700';
+                    photoStatusMsg.textContent = 'Фото успешно добавлено!';
+                    setTimeout(function () { photoStatusMsg.textContent = ''; }, 2500);
+                } catch (err) {
+                    photoStatusMsg.className = 'text-xs font-medium text-red-600';
+                    photoStatusMsg.textContent = 'Ошибка загрузки фото.';
+                } finally {
+                    photoUploadInput.value = '';
+                }
+            });
+        })();
+    </script>
+
+    <!-- ==========================================
+         СКРИПТ 2: FIREBASE AUTH И FIRESTORE (brudery-kra)
+         ========================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import {
+            getAuth,
+            signInWithEmailAndPassword,
+            signOut,
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import {
+            getFirestore,
+            doc,
+            setDoc,
+            addDoc,
+            updateDoc,
+            deleteDoc,
+            collection,
+            onSnapshot
+        } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        (async function initFirebaseBackend() {
+            const bridge = window.BruderApp;
+            if (!bridge) return;
+
+            const firebaseConfig = {
+                apiKey: "AIzaSyBWe2pv2cKujsoNKrDl2khdkZMtgs_ssqw",
+                authDomain: "brudery-kra.firebaseapp.com",
+                projectId: "brudery-kra",
+                storageBucket: "brudery-kra.firebasestorage.app",
+                messagingSenderId: "894708096139",
+                appId: "1:894708096139:web:548adf19ac17a42b2f088e",
+                measurementId: "G-G4FGCF9MJ3"
+            };
+
+            let app = null;
+            let auth = null;
+            let db = null;
+            let currentUser = null;
+            let visitRecorded = false;
+            let unsubVisits = null;
+            let unsubMessages = null;
+            let unsubPhotos = null;
+
+            function stopPrivateListeners() {
+                if (typeof unsubVisits === 'function') { unsubVisits(); unsubVisits = null; }
+                if (typeof unsubMessages === 'function') { unsubMessages(); unsubMessages = null; }
+            }
+
+            function detectDevice() {
+                const ua = navigator.userAgent || '';
+                if (/Mobi|Android|iPhone/i.test(ua)) return 'Телефон';
+                if (/iPad|Tablet/i.test(ua)) return 'Планшет';
+                return 'Компьютер';
+            }
+
+            try {
+                app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+                bridge.backendReady = true;
+
+                bridge.loginOwner = async function (email, password) {
+                    await signInWithEmailAndPassword(auth, email, password);
+                };
+
+                bridge.logoutOwner = async function () {
+                    await signOut(auth);
+                };
+
+                bridge.submitInquiry = async function (payload) {
+                    await addDoc(collection(db, 'orders'), {
+                        name: payload.name,
+                        contact: payload.contact,
+                        message: payload.message,
+                        read: false,
+                        createdAt: Date.now()
+                    });
+                };
+
+                bridge.markMessageRead = async function (id, readState) {
+                    if (!currentUser) return;
+                    await updateDoc(doc(db, 'orders', id), { read: Boolean(readState) });
+                };
+
+                bridge.deleteMessage = async function (id) {
+                    if (!currentUser) return;
+                    await deleteDoc(doc(db, 'orders', id));
+                };
+
+                bridge.uploadPhoto = async function (photoObj) {
+                    if (!currentUser) return;
+                    await addDoc(collection(db, 'products'), {
+                        kind: 'photo',
+                        title: photoObj.title,
+                        subtitle: photoObj.subtitle,
+                        dataUrl: photoObj.dataUrl,
+                        createdAt: Date.now()
+                    });
+                };
+
+                bridge.deletePhoto = async function (id) {
+                    if (!currentUser) return;
+                    await deleteDoc(doc(db, 'products', id));
+                };
+
+                bridge.saveCatalogItem = async function (itemObj, existingId) {
+                    if (!currentUser) return;
+                    const docPayload = {
+                        kind: 'catalog',
+                        name: itemObj.name,
+                        price: itemObj.price,
+                        dimensions: itemObj.dimensions,
+                        status: itemObj.status,
+                        description: itemObj.description,
+                        createdAt: itemObj.createdAt || Date.now()
+                    };
+                    if (existingId) {
+                        await setDoc(doc(db, 'products', existingId), docPayload);
+                    } else {
+                        await addDoc(collection(db, 'products'), docPayload);
+                    }
+                };
+
+                bridge.deleteCatalogItem = async function (id) {
+                    if (!currentUser) return;
+                    await deleteDoc(doc(db, 'products', id));
+                };
+
+                if (!visitRecorded) {
+                    visitRecorded = true;
+                    try {
+                        await addDoc(collection(db, 'stats'), {
+                            timestamp: Date.now(),
+                            device: detectDevice()
+                        });
+                    } catch (e) {
+                        // Резервный режим при недоступности сети
+                    }
+                }
+
+                if (!unsubPhotos) {
+                    try {
+                        unsubPhotos = onSnapshot(
+                            collection(db, 'products'),
+                            function (snap) {
+                                const allDocs = snap.docs.map(function (d) {
+                                    return Object.assign({ id: d.id }, d.data());
+                                });
+                                allDocs.sort(function (a, b) { return (a.createdAt || 0) - (b.createdAt || 0); });
+
+                                const photos = allDocs.filter(function (docItem) {
+                                    return Boolean(docItem.dataUrl) || docItem.kind === 'photo';
+                                });
+                                const catalog = allDocs.filter(function (docItem) {
+                                    return docItem.kind === 'catalog' || (!docItem.dataUrl && Boolean(docItem.name));
+                                });
+
+                                if (bridge.renderGallery) bridge.renderGallery(photos);
+                                if (bridge.renderAdminPhotos) bridge.renderAdminPhotos(photos);
+                                if (bridge.renderCatalog) bridge.renderCatalog(catalog);
+                                if (bridge.renderAdminCatalog) bridge.renderAdminCatalog(catalog);
+                            },
+                            function () {
+                                if (bridge.renderGallery) bridge.renderGallery(bridge.localPhotos);
+                                if (bridge.renderCatalog) bridge.renderCatalog(bridge.localCatalog);
+                            }
+                        );
+                    } catch (e) {
+                        // Игнорируем ошибку подписки
+                    }
+                }
+
+                onAuthStateChanged(auth, function (user) {
+                    currentUser = user;
+                    const isOwner = Boolean(user && user.email);
+                    if (isOwner) {
+                        if (bridge.setAuthState) bridge.setAuthState(user.email);
+                        stopPrivateListeners();
+
+                        unsubVisits = onSnapshot(
+                            collection(db, 'stats'),
+                            function (snap) {
+                                const visits = snap.docs.map(function (d) {
+                                    return Object.assign({ id: d.id }, d.data());
+                                });
+                                if (bridge.renderVisits) bridge.renderVisits(visits);
+                            },
+                            function () {
+                                if (bridge.renderVisits) bridge.renderVisits(bridge.localVisits);
+                            }
+                        );
+
+                        unsubMessages = onSnapshot(
+                            collection(db, 'orders'),
+                            function (snap) {
+                                const msgs = snap.docs.map(function (d) {
+                                    return Object.assign({ id: d.id }, d.data());
+                                });
+                                if (bridge.renderMessages) bridge.renderMessages(msgs);
+                            },
+                            function () {
+                                if (bridge.renderMessages) bridge.renderMessages(bridge.localMessages);
+                            }
+                        );
+                    } else {
+                        stopPrivateListeners();
+                        if (bridge.setAuthState) bridge.setAuthState(null);
+                    }
+                });
+            } catch (err) {
+                // Интерфейс продолжает работать в памяти браузера при ошибке инициализации
+            }
+        })();
+    </script>
+</body>
+</html>
